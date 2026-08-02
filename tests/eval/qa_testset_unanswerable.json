@@ -1,0 +1,452 @@
+[
+  {
+    "question": "Does the $2,000 L&D budget cover travel and accommodation costs for an out-of-town conference, or only the registration fee?",
+    "ground_truth": "The Benefits Guide confirms a $2,000 annual L&D budget for courses, certifications, conferences, or books, but does not specify whether travel/accommodation costs are included or only registration-type fees. This is not covered — please contact HR or your manager.",
+    "category": "HR"
+  },
+  {
+    "question": "If my L&D budget request is denied by my manager, is there a formal appeal process?",
+    "ground_truth": "The Benefits Guide states L&D requests require manager approval but does not describe an appeal or escalation process if a request is denied. This is not covered — please contact HR.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I roll over or borrow against next year's L&D budget for an expensive certification that exceeds $2,000?",
+    "ground_truth": "The Benefits Guide explicitly states unused L&D funds do not carry over to the following year, but it does not address borrowing against a future year's budget for a single large expense. This is not covered — please contact HR.",
+    "category": "HR"
+  },
+  {
+    "question": "Is the $2,000 L&D budget prorated for employees who join partway through the year?",
+    "ground_truth": "The Benefits Guide states the L&D budget is an annual $2,000 allotment but does not mention proration for new hires joining mid-year. This is not covered — please contact HR.",
+    "category": "HR"
+  },
+  {
+    "question": "How long does it typically take for an L&D budget request to be approved once submitted through the L&D Portal?",
+    "ground_truth": "The Benefits Guide confirms L&D requests are submitted through the L&D Portal and require manager approval, but it does not state an expected approval turnaround time. This is not covered — please contact HR.",
+    "category": "HR"
+  },
+  {
+    "question": "Does the company offer any internal mentorship or coaching program as part of L&D, separate from the $2,000 budget?",
+    "ground_truth": "The Benefits Guide only describes the $2,000 individual L&D budget for courses, certifications, conferences, and books. It does not mention an internal mentorship or coaching program. This is not covered — please contact HR or L&D.",
+    "category": "HR"
+  },
+  {
+    "question": "If I leave the company shortly after using my L&D budget for a certification, do I have to repay any of it?",
+    "ground_truth": "The Benefits Guide does not mention any repayment or clawback obligation tied to L&D budget usage upon departure. This is not covered — please contact HR.",
+    "category": "HR"
+  },
+  {
+    "question": "Can the L&D budget be used toward a full degree program, like a part-time MBA?",
+    "ground_truth": "The Benefits Guide lists courses, certifications, conferences, and books as eligible L&D budget uses but does not clarify whether a full degree program qualifies. This is not covered — please contact HR or L&D.",
+    "category": "HR"
+  },
+  {
+    "question": "Is there a minimum tenure requirement before an employee becomes eligible to use the L&D budget?",
+    "ground_truth": "The Benefits Guide describes the L&D budget as an employee benefit but does not mention a minimum tenure or waiting period before it can be used. This is not covered — please contact HR.",
+    "category": "HR"
+  },
+  {
+    "question": "Does the company provide paid time off to attend L&D-approved courses or conferences, or only the funding?",
+    "ground_truth": "The Benefits Guide covers the financial side of the L&D budget but does not address whether attending an approved course or conference during work hours is separately covered by paid time off. This is not covered — please contact HR or your manager.",
+    "category": "HR"
+  },
+  {
+    "question": "Are there pre-approved or recommended vendors/platforms (e.g. specific online course providers) for L&D spending, or can I choose any provider?",
+    "ground_truth": "The Benefits Guide does not list any pre-approved or recommended L&D vendors or platforms. This is not covered — please contact HR or L&D.",
+    "category": "HR"
+  },
+  {
+    "question": "Is there a limit on how many separate L&D requests I can submit per year, or only the total $2,000 dollar cap?",
+    "ground_truth": "The Benefits Guide states the L&D budget is capped at $2,000 annually but does not mention any limit on the number of individual requests submitted against that cap. This is not covered — please contact HR.",
+    "category": "HR"
+  },
+  {
+    "question": "Does an L&D budget request require a formal business case or justification document beyond the request itself?",
+    "ground_truth": "The Benefits Guide states L&D requests require manager approval but does not specify what documentation, if any, must accompany a request. This is not covered — please contact HR or L&D.",
+    "category": "HR"
+  },
+  {
+    "question": "Are manager-led internal trainings or team workshops funded separately from the individual $2,000 L&D budget?",
+    "ground_truth": "The Benefits Guide only describes the individual employee L&D budget. It does not mention funding or budgeting for manager-led internal trainings or team workshops. This is not covered — please contact HR or L&D.",
+    "category": "HR"
+  },
+  {
+    "question": "How is 'job-related' defined for L&D budget eligibility — is manager sign-off sufficient, or is there a formal review committee?",
+    "ground_truth": "The Benefits Guide requires L&D spending to be for 'job-related' courses, certifications, conferences, or books and requires manager approval, but it does not define how relevance is formally assessed or whether a review committee is involved. This is not covered — please contact HR.",
+    "category": "HR"
+  },
+  {
+    "question": "What is the name of the company's expense management system, and how do I get access to it?",
+    "ground_truth": "The Payroll Guide refers only generically to 'the company's expense management system' without naming it or explaining how to get access. This is not covered — please contact Payroll or IT.",
+    "category": "IT"
+  },
+  {
+    "question": "Is there a mileage reimbursement rate for using my personal vehicle for business travel?",
+    "ground_truth": "The Payroll Guide covers general expense reimbursement timing (within 10 business days) and receipt requirements but does not mention a mileage rate for personal vehicle use. This is not covered — please contact Payroll.",
+    "category": "HR"
+  },
+  {
+    "question": "What is the per-diem or meal allowance limit for business travel?",
+    "ground_truth": "The Payroll Guide describes the general expense reimbursement process but does not specify a per-diem or meal allowance limit for business travel. This is not covered — please contact Payroll.",
+    "category": "HR"
+  },
+  {
+    "question": "Does the company issue corporate credit cards, or is expense reimbursement always paid out-of-pocket first?",
+    "ground_truth": "The Payroll Guide describes reimbursement of 'approved business expenses' but does not mention whether a corporate card program exists as an alternative to out-of-pocket payment. This is not covered — please contact Payroll.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens if I lose a receipt for a business expense — can I still be reimbursed?",
+    "ground_truth": "The Payroll Guide requires itemized receipts submitted within 30 days of the expense but does not address what happens if a receipt is lost or unavailable. This is not covered — please contact Payroll.",
+    "category": "HR"
+  },
+  {
+    "question": "Is there a dollar threshold above which an expense requires additional approval beyond my direct manager?",
+    "ground_truth": "The Payroll Guide describes the general expense reimbursement timeline but does not mention any approval threshold or escalation for larger expenses. This is not covered — please contact Payroll.",
+    "category": "HR"
+  },
+  {
+    "question": "Are client entertainment or meal expenses reimbursable, and if so, is there a spending cap?",
+    "ground_truth": "The Payroll Guide covers 'approved business expenses' generally but does not specify whether client entertainment or meals are an eligible category, nor any associated cap. This is not covered — please contact Payroll.",
+    "category": "HR"
+  },
+  {
+    "question": "How are international business trip expenses handled — is reimbursement issued in local currency or converted to USD?",
+    "ground_truth": "The Payroll Guide describes the standard expense reimbursement process but does not address currency conversion or handling for international business travel. This is not covered — please contact Payroll.",
+    "category": "HR"
+  },
+  {
+    "question": "If an expense report is rejected, is there an appeal or resubmission process?",
+    "ground_truth": "The Payroll Guide describes how to submit an expense claim and its reimbursement timeline but does not mention what happens if a claim is rejected, or how to appeal or resubmit. This is not covered — please contact Payroll.",
+    "category": "HR"
+  },
+  {
+    "question": "Is there a specific list of expense categories that are explicitly NOT reimbursable?",
+    "ground_truth": "The Payroll Guide refers only to 'approved business expenses' generally and does not provide a list of categories that are excluded from reimbursement. This is not covered — please contact Payroll.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I request an advance/upfront payment for an anticipated large business expense instead of paying out-of-pocket first?",
+    "ground_truth": "The Payroll Guide describes reimbursement as happening after an expense is incurred and approved, but does not mention any advance-payment option for anticipated large expenses. This is not covered — please contact Payroll.",
+    "category": "HR"
+  },
+  {
+    "question": "Are home office supplies, beyond the remote-work stipend, reimbursable as a business expense?",
+    "ground_truth": "The Payroll Guide covers general business expense reimbursement but does not address whether home office supplies fall under this process versus the separate remote-work stipend mentioned in the Benefits Guide. This is not covered — please contact Payroll or HR.",
+    "category": "HR"
+  },
+  {
+    "question": "Is there a separate approval workflow for expenses incurred while traveling internationally versus domestically?",
+    "ground_truth": "The Payroll Guide describes a single general expense reimbursement process and does not distinguish an international travel approval workflow from a domestic one. This is not covered — please contact Payroll.",
+    "category": "HR"
+  },
+  {
+    "question": "How far in advance of a business trip can I submit expense pre-approval, if pre-approval is required at all?",
+    "ground_truth": "The Payroll Guide describes submitting expense claims after an expense is incurred but does not mention a pre-approval process or timeline for upcoming business trips. This is not covered — please contact Payroll.",
+    "category": "HR"
+  },
+  {
+    "question": "Does the expense management system integrate with the employee self-service payroll portal, or are they entirely separate systems?",
+    "ground_truth": "The Payroll Guide mentions the expense management system and the self-service payroll portal separately but does not state whether the two systems are integrated or independent. This is not covered — please contact Payroll or IT.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I log into the HR Portal for the first time, and what credentials do I use?",
+    "ground_truth": "Multiple guides (Leave Policy, Benefits Guide, Payroll Guide) reference actions performed through the HR Portal/HRIS, but none explain the first-time login process or what credentials to use. This is not covered — please contact HR or IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Is the HR Portal accessible via a mobile app, or only through a desktop browser?",
+    "ground_truth": "The knowledge base references the HR Portal/HRIS extensively as where various HR actions are performed, but no document describes its supported access methods (mobile app vs. desktop browser). This is not covered — please contact HR or IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "If I forget my HR Portal password, is the reset process the same as my regular company account, or different?",
+    "ground_truth": "The Account Management & Password Reset Guide covers resetting your main company account password but does not address whether the HR Portal/HRIS uses the same credentials and reset process or a separate one. This is not covered — please contact HR or IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Which browsers are officially supported for the HRIS system?",
+    "ground_truth": "The knowledge base references the HRIS in several HR guides (e.g. Performance Management Guide) but does not document supported browsers or technical requirements for accessing it. This is not covered — please contact HR or IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I navigate to my digital pay stubs within the employee self-service portal?",
+    "ground_truth": "The Payroll Guide confirms digital pay stubs are available through the employee self-service payroll portal but does not walk through the navigation steps to find them. This is not covered — please contact Payroll.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I download a bulk history of all my past leave applications from the HR portal, or only view them one at a time?",
+    "ground_truth": "The Leave Policy describes submitting leave applications through the LMS/HR portal but does not describe any bulk export or history-download capability. This is not covered — please contact HR.",
+    "category": "HR"
+  },
+  {
+    "question": "Is single sign-on (SSO) supported for logging into the HRIS, or does it require a separate username and password?",
+    "ground_truth": "The knowledge base references company SSO for tools like Slack, Zoom, and VPN, but no document confirms whether the HRIS/HR Portal is included in the SSO setup or requires separate credentials. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I update my emergency contact information in the HR system?",
+    "ground_truth": "The knowledge base does not describe how to update emergency contact information, or which system (HR Portal, HRIS) is used to do so. This is not covered — please contact HR.",
+    "category": "HR"
+  },
+  {
+    "question": "If the HR Portal is down or inaccessible, is there a backup way to submit a time-sensitive leave request?",
+    "ground_truth": "The Leave Policy and Attendance & Remote Work Guide both require leave requests to be submitted through the HR system/portal but do not describe a fallback process if the system is unavailable. This is not covered — please contact HR directly.",
+    "category": "HR"
+  },
+  {
+    "question": "Can my manager see all fields in my HRIS profile, or are some sections restricted to HR only?",
+    "ground_truth": "The Performance Management Guide notes that performance documentation in the HRIS is confidential and limited to specific roles, but no document describes field-level access permissions for an employee's general HRIS profile. This is not covered — please contact HR.",
+    "category": "HR"
+  },
+  {
+    "question": "How do I know if my submitted leave request in the HR portal is still pending manager approval or has already been processed?",
+    "ground_truth": "The Leave Policy describes the manager-approval step for leave requests submitted via the LMS/HR portal but does not describe how to check a request's current approval status within the system. This is not covered — please contact HR.",
+    "category": "HR"
+  },
+  {
+    "question": "Is there a way to grant a colleague temporary delegate access to approve requests in the HRIS while I'm on leave?",
+    "ground_truth": "The knowledge base does not mention any delegate-access or approval-delegation feature within the HRIS for managers who are unavailable. This is not covered — please contact HR or IT Support.",
+    "category": "HR"
+  },
+  {
+    "question": "Does the HR Portal send email or SMS notifications when an action, like a leave approval, is completed?",
+    "ground_truth": "The knowledge base does not describe any notification system (email/SMS) tied to HR Portal actions such as leave approvals. This is not covered — please contact HR.",
+    "category": "HR"
+  },
+  {
+    "question": "How do I access historical performance review documents stored in the HRIS from previous years?",
+    "ground_truth": "The Performance Management Guide confirms performance documentation is stored in the HRIS but does not describe how an employee navigates to or retrieves historical records from prior review cycles. This is not covered — please contact HR.",
+    "category": "HR"
+  },
+  {
+    "question": "Is there a dedicated help desk or support contact specifically for HR Portal/HRIS technical issues, separate from general IT support?",
+    "ground_truth": "The knowledge base references general IT Support and general HR contacts separately but does not specify whether HR Portal/HRIS technical issues have a dedicated support channel of their own. This is not covered — please contact HR or IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Where are the company's servers or data centers physically located?",
+    "ground_truth": "No guide in the knowledge base describes the physical location of company servers or data centers. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Does the company use on-premise servers, cloud infrastructure, or a hybrid model for internal systems?",
+    "ground_truth": "The knowledge base references specific cloud tools (e.g. Box, Google Drive, Zoom) but does not describe the underlying hosting model for the company's own internal systems. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "What is the backup schedule for company servers, and how often is data backed up?",
+    "ground_truth": "The knowledge base does not describe a server backup schedule or data backup frequency. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "What is the company's disaster recovery plan if a data center or core system goes offline?",
+    "ground_truth": "No document in the knowledge base describes a disaster recovery plan for infrastructure outages. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Who do I contact if I want to propose a new internal infrastructure project or server request?",
+    "ground_truth": "The knowledge base covers standard hardware and software access requests but does not describe a process for proposing new infrastructure projects or server provisioning. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Is there a scheduled maintenance window when internal systems/servers are regularly taken offline for updates?",
+    "ground_truth": "The knowledge base does not mention a recurring maintenance window schedule for internal systems. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "What cloud provider(s) does the company use to host its internal applications (e.g. AWS, Azure, GCP)?",
+    "ground_truth": "The knowledge base references specific SaaS tools (Zoom, Slack, Box, Google Drive) but does not name the underlying cloud provider(s) hosting the company's own internal applications. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Is there a status page or dashboard where I can check if company infrastructure/systems are experiencing an outage?",
+    "ground_truth": "The knowledge base describes submitting a ticket when something isn't working but does not mention a status page or dashboard for checking known infrastructure outages. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "What is the process for requesting a new virtual server or cloud resource for a team project?",
+    "ground_truth": "The knowledge base covers requesting software access and hardware but does not describe a process for provisioning virtual servers or cloud compute resources. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "How is network infrastructure (switches, routers, firewalls) maintained, and by which team?",
+    "ground_truth": "The Network Troubleshooting Guide covers employee-facing WiFi/connectivity issues but does not describe how the underlying network infrastructure (switches, routers, firewalls) is maintained or by whom. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "What is the company's data retention policy for server logs and infrastructure monitoring data?",
+    "ground_truth": "The knowledge base does not describe a retention policy for server logs or infrastructure monitoring data. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Is there redundancy or failover built into the company's core infrastructure in case of a hardware failure?",
+    "ground_truth": "No document in the knowledge base describes redundancy or failover architecture for core infrastructure. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "What uptime SLA does IT infrastructure commit to for internal business-critical applications?",
+    "ground_truth": "The knowledge base does not state an uptime SLA for internal applications or infrastructure. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Who is responsible for patching and maintaining the operating systems on company servers?",
+    "ground_truth": "The Security & MFA Handbook describes group policy enforcement on employee workstations but does not address server OS patching responsibility. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Does the company have a policy allowing teams to self-host their own tools on separate infrastructure?",
+    "ground_truth": "The knowledge base requires software access requests to go through IT but does not address whether teams may self-host tools on their own infrastructure. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "What is the process for requesting a Microsoft 365 or Google Workspace license upgrade to a higher tier?",
+    "ground_truth": "The Communication Tools Guide describes requesting a Zoom host license upgrade specifically, but no document describes upgrading Microsoft 365 or Google Workspace license tiers. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Does the company track software license utilization to reclaim unused seats, or is that the employee's responsibility to report?",
+    "ground_truth": "The Account Management & Password Reset Guide mentions requesting removal of access you no longer need, but does not describe whether license utilization is actively tracked/reclaimed by IT or relies on employees self-reporting. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Is there a limit on how many software licenses one employee can be assigned across different applications?",
+    "ground_truth": "The knowledge base describes requesting software access per application but does not mention any cap on the total number of licenses an individual employee can hold. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Are personal-use installations of company-licensed software, such as on a personal laptop, permitted under the license terms?",
+    "ground_truth": "The Software Access & Troubleshooting Guide covers activation troubleshooting for company devices but does not address whether company software licenses may be installed on personal devices. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "How often does the company conduct software license compliance audits?",
+    "ground_truth": "The knowledge base does not mention license compliance audits or their frequency. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "What is the cost of a Salesforce license upgrade, and who approves the budget for it?",
+    "ground_truth": "The Software Access & Troubleshooting Guide lists Salesforce among licensed company applications but does not state license costs or budget approval authority for upgrades. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Is there a difference between a 'named user' license and a 'floating/concurrent' license for shared software tools, and which model does the company use?",
+    "ground_truth": "The knowledge base does not describe the licensing model (named-user vs. floating/concurrent) used for any shared software tool. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "If two departments want to share a single paid software license, is that allowed under the company's licensing agreements?",
+    "ground_truth": "The knowledge base does not address whether a software license can be shared across departments. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "What happens to a software license when an employee transfers to a different department — does it transfer with them automatically?",
+    "ground_truth": "The knowledge base describes requesting access for a new or transferring employee generally, but does not specifically address whether existing software licenses transfer automatically on an internal department move. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Does the company have enterprise licensing agreements or volume discounts with any specific software vendors?",
+    "ground_truth": "The knowledge base does not mention enterprise licensing agreements or volume discount arrangements with vendors. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Is there an approval hierarchy for software licenses above a certain cost threshold, separate from the standard software access request process?",
+    "ground_truth": "The knowledge base describes a single standard software access request/approval process (manager approval via ticket) but does not mention any additional approval tier based on license cost. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Who manages license renewals, and how far in advance are expiring licenses typically renewed?",
+    "ground_truth": "The Software Access & Troubleshooting Guide describes checking a license's expiration date within an application but does not describe who manages renewals or the renewal timeline. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Are open-source software installations subject to the same licensing approval process as commercial software?",
+    "ground_truth": "The knowledge base describes the approval process for licensed commercial applications but does not address open-source software specifically. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Does the company provide any discounted or subsidized personal software licenses as an employee perk?",
+    "ground_truth": "The knowledge base does not mention any employee perk involving discounted or subsidized personal software licenses. This is not covered — please contact IT Support or HR.",
+    "category": "IT"
+  },
+  {
+    "question": "If a software vendor discontinues a license tier the company currently uses, how are affected employees notified?",
+    "ground_truth": "The knowledge base does not describe a notification process for vendor-driven license tier changes or discontinuations. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "What sections or categories does the company intranet homepage organize content into?",
+    "ground_truth": "The knowledge base describes submitting an article to the intranet and updating your intranet profile, but does not describe the intranet homepage's overall structure or content categories. This is not covered — please contact IT Support or the Communications team.",
+    "category": "IT"
+  },
+  {
+    "question": "Is there a search function on the intranet, and how do I use it to find a specific policy document?",
+    "ground_truth": "No document in the knowledge base describes an intranet search feature or how to use it to locate specific content. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Can I access the intranet from outside the office without being connected to VPN?",
+    "ground_truth": "The VPN Guide confirms the intranet is an internal-only resource reachable via VPN when off-network, but does not state whether any alternative, VPN-free access method exists. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Is there a company org chart or employee directory available on the intranet?",
+    "ground_truth": "The knowledge base does not mention an org chart or employee directory feature on the intranet. This is not covered — please contact IT Support or HR.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I find my department's specific team page or resources on the intranet?",
+    "ground_truth": "The knowledge base describes logging into the intranet to submit an article or update a profile but does not describe navigating to department-specific team pages. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Who is responsible for maintaining and updating the overall intranet site structure?",
+    "ground_truth": "The Communication Tools Guide notes that submitted articles are reviewed by the Communications team, but does not state who owns or maintains the intranet's overall site structure. This is not covered — please contact IT Support or the Communications team.",
+    "category": "IT"
+  },
+  {
+    "question": "Is the intranet accessible on mobile devices, or only via desktop browser?",
+    "ground_truth": "The knowledge base does not state whether the intranet supports mobile access or is desktop-browser only. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "How often is intranet content reviewed or archived for accuracy?",
+    "ground_truth": "The Communication Tools Guide describes a review step before a new article is published, but does not mention any ongoing review or archival process for existing intranet content. This is not covered — please contact IT Support or the Communications team.",
+    "category": "IT"
+  },
+  {
+    "question": "Can I bookmark or favorite frequently used intranet pages for quick access?",
+    "ground_truth": "The knowledge base does not mention a bookmarking or favoriting feature on the intranet. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Is there a company news or announcements feed on the intranet homepage?",
+    "ground_truth": "The knowledge base does not describe the intranet homepage's content, including whether a news or announcements feed exists. This is not covered — please contact IT Support or the Communications team.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I report outdated or broken content on an intranet page that isn't my own article?",
+    "ground_truth": "The knowledge base describes how to submit a new article but does not describe a process for reporting outdated or broken content on existing pages. This is not covered — please contact IT Support or the Communications team.",
+    "category": "IT"
+  },
+  {
+    "question": "Are there different intranet access permissions for different departments or seniority levels?",
+    "ground_truth": "The knowledge base mentions contributor access as a distinct permission level for submitting articles, but does not address whether general content-viewing access varies by department or seniority. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Is there an intranet onboarding tour or orientation guide for new employees to learn how to navigate it?",
+    "ground_truth": "The Onboarding Guide covers systems training generally during the first week but does not mention a specific intranet navigation tour or orientation guide. This is not covered — please contact IT Support or your onboarding buddy.",
+    "category": "IT"
+  },
+  {
+    "question": "Can I access company policy documents, like the Employee Handbook, directly through the intranet, or only through HR-provided links?",
+    "ground_truth": "The knowledge base does not state whether policy documents such as the Employee Handbook are hosted on and browsable from the intranet directly. This is not covered — please contact HR or IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Is there a way to provide feedback or suggestions about the intranet's design or content directly through the site?",
+    "ground_truth": "The knowledge base does not mention a feedback or suggestion mechanism built into the intranet itself. This is not covered — please contact IT Support or the Communications team.",
+    "category": "IT"
+  }
+]

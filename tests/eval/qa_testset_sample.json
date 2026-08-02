@@ -1,0 +1,62 @@
+[
+  {
+    "question": "How many earned leaves do I get per year?",
+    "ground_truth": "Employees are entitled to 15 days of Earned Leave (Privilege Leave) per calendar year.",
+    "category": "HR"
+  },
+  {
+    "question": "What are the password complexity requirements?",
+    "ground_truth": "Passwords must be at least 12 characters and include one uppercase letter, one number, and one symbol.",
+    "category": "IT"
+  },
+  {
+    "question": "Why is it important for me to formally acknowledge company policies?",
+    "ground_truth": "Formally acknowledging policies confirms you have read, understood, and agree to comply with them. It ensures you are aware of expectations, demonstrates your commitment to following them, and is retained by HR in your permanent employee file for future compliance reviews or audits.",
+    "category": "HR"
+  },
+  {
+    "question": "Should I try all the self-service troubleshooting steps first if I suspect a security incident?",
+    "ground_truth": "No. You should submit a ticket immediately without attempting the self-service steps if you suspect a security incident, such as unexpected account activity, phishing, or malware.",
+    "category": "IT"
+  },
+  {
+    "question": "My Remote Desktop session keeps freezing intermittently. What should I try before submitting a ticket?",
+    "ground_truth": "Check your local internet connection stability with a speed test, close unnecessary applications and browser tabs, and lower the display resolution/quality setting in your Remote Desktop client, since high resolution over a limited connection can cause freezing.",
+    "category": "IT"
+  },
+  {
+    "question": "Can I set up more than one MFA method on my account?",
+    "ground_truth": "Yes. You can add a second device or backup method by going to Security > Multi-Factor Authentication > Manage Methods and clicking Add Another Method. Having at least two MFA methods is strongly recommended to avoid lockouts.",
+    "category": "IT"
+  },
+  {
+    "question": "Can I take part of my maternity leave before my delivery date?",
+    "ground_truth": "Yes, up to 8 weeks of Maternity Leave may be availed before the expected date of delivery, with the remainder taken after delivery, subject to medical advice.",
+    "category": "HR"
+  },
+  {
+    "question": "I ran the printer cleaning cycle but print quality is still poor. What should I do?",
+    "ground_truth": "The toner/ink cartridge likely needs replacement — submit a ticket labeled 'Printer Supplies – [Location]' for a replacement request.",
+    "category": "IT"
+  },
+  {
+    "question": "Am I eligible for compensatory off if I am a manager?",
+    "ground_truth": "Employees in managerial or leadership roles are generally not eligible for Compensatory Off, unless specifically approved by the CEO.",
+    "category": "HR"
+  },
+  {
+    "question": "Does SiliconValleyTech Solutions have an equal opportunity policy?",
+    "ground_truth": "Yes. The company is an equal opportunity employer and prohibits discrimination and harassment based on race, color, religion, sex, national origin, age, disability, genetic information, veteran status, sexual orientation, gender identity or expression, marital status, or any other characteristic protected by applicable law, across all aspects of employment.",
+    "category": "HR"
+  },
+  {
+    "question": "I need shared drive access for the first time. Should I follow the network troubleshooting steps?",
+    "ground_truth": "No. If this is your first time requesting access to a shared drive, you should follow the access request process in the Account Management & Password Reset Guide rather than troubleshooting connectivity.",
+    "category": "IT"
+  },
+  {
+    "question": "What happens to someone who retaliates against a person who reported a concern?",
+    "ground_truth": "Anyone found to have retaliated against a reporter will face disciplinary action, up to and including termination.",
+    "category": "HR"
+  }
+]

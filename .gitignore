@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# secrets
+.env
+
+# local data (Chroma persistence, SQLite db)
+.data/
+
+.DS_Store
+
+# Streamlit agent skills (environment-specific symlinks)
+.agents/skills/developing-with-streamlit/
+.claude/skills/developing-with-streamlit/

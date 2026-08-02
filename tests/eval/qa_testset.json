@@ -1,0 +1,2442 @@
+[
+  {
+    "question": "What do I need to complete before my first day at the company?",
+    "ground_truth": "Before your first day, you should have signed and returned your offer letter and employment agreement, completed background verification, and submitted required documents such as identity proof, address proof, educational certificates, previous employment relieving/experience letters, and bank account details for payroll setup.",
+    "category": "HR"
+  },
+  {
+    "question": "What information is included in the welcome email HR sends before I join?",
+    "ground_truth": "The welcome email, sent approximately one week before your start date, includes your reporting time, your reporting manager's name, the office address (or remote login instructions), and a copy of the Employee Onboarding Guide.",
+    "category": "HR"
+  },
+  {
+    "question": "Who arranges for my laptop and system access to be ready before I start?",
+    "ground_truth": "HR notifies IT in advance so that your laptop, accessories, and system access are prepared ahead of your start date, ensuring everything is ready on Day One.",
+    "category": "HR"
+  },
+  {
+    "question": "What is an onboarding buddy?",
+    "ground_truth": "An onboarding buddy is a peer from your team who is assigned to help you informally navigate your first few weeks at the company.",
+    "category": "HR"
+  },
+  {
+    "question": "What can I expect to happen on my first day?",
+    "ground_truth": "Day One typically includes welcome and registration with HR, receiving a welcome kit (laptop, access card, swag, documents to sign), an HR orientation session, IT account setup, a one-on-one with your manager, introductions to your team and buddy, and workstation setup.",
+    "category": "HR"
+  },
+  {
+    "question": "How long is the HR orientation session on Day One?",
+    "ground_truth": "The HR orientation session on Day One typically lasts 60–90 minutes and covers company history, mission and values, organizational structure, key policies, and a Q&A segment.",
+    "category": "HR"
+  },
+  {
+    "question": "What system access should I have by the end of Day One?",
+    "ground_truth": "By the end of Day One, you should have working access to your company email, MS Teams, and the HR leave management system.",
+    "category": "HR"
+  },
+  {
+    "question": "What topics are covered during my first week on the job?",
+    "ground_truth": "Week One covers a policy deep-dive (Employee Handbook, Code of Conduct, WFH Policy, POSH Policy, Confidentiality Policy), systems training, departmental orientation meetings, goal setting with your manager, introduction to daily scrums, and mandatory trainings such as information security and POSH awareness.",
+    "category": "HR"
+  },
+  {
+    "question": "When is POSH training typically scheduled for new hires?",
+    "ground_truth": "POSH (Prevention of Sexual Harassment) awareness training is typically scheduled within the first two weeks of onboarding.",
+    "category": "HR"
+  },
+  {
+    "question": "What are the goals for my first 30, 60, and 90 days?",
+    "ground_truth": "In the first 30 days, the focus is learning and integration — understanding workflows, completing mandatory training, and building relationships. By 60 days, the focus shifts to contribution — owning small deliverables and seeking feedback. By 90 days, the focus is independent ownership — owning assigned projects, demonstrating initiative, and completing a first formal check-in with your manager.",
+    "category": "HR"
+  },
+  {
+    "question": "How often should my manager check in with me during my first 90 days?",
+    "ground_truth": "Managers are expected to hold regular check-ins during this period, with weekly 1:1s recommended to ensure the new hire is supported and receiving timely feedback.",
+    "category": "HR"
+  },
+  {
+    "question": "What documents am I required to sign or acknowledge as a new employee?",
+    "ground_truth": "New employees are required to review, sign, or digitally acknowledge the Offer Letter and Employment Agreement, the Employee Handbook, the Code of Conduct, the Work From Home (WFH) Policy, the Confidentiality and Non-Disclosure Agreement, the Anti-Harassment (POSH) Policy, the IT and Acceptable Use Policy, and any role-specific compliance forms.",
+    "category": "HR"
+  },
+  {
+    "question": "Why is it important for me to formally acknowledge company policies?",
+    "ground_truth": "Formally acknowledging policies confirms you have read, understood, and agree to comply with them. It ensures you are aware of expectations, demonstrates your commitment to following them, and is retained by HR in your permanent employee file for future compliance reviews or audits.",
+    "category": "HR"
+  },
+  {
+    "question": "What equipment and system access will IT set up for me before or on my start date?",
+    "ground_truth": "IT will provision a company laptop and standard accessories, a corporate email account and calendar, an MS Teams account with appropriate channel access, HRMS/leave management system login, VPN or secure remote access credentials for hybrid/remote roles, and role-specific software licenses.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I use my personal laptop to access company systems?",
+    "ground_truth": "No. Employees are required to use company-provided devices for all official work. Personal devices should not be used to access sensitive company data, in order to maintain data security and policy compliance.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I accidentally damage my company laptop?",
+    "ground_truth": "You should promptly inform IT and HR so the issue can be assessed and addressed appropriately.",
+    "category": "HR"
+  },
+  {
+    "question": "What is the primary channel for official work communication?",
+    "ground_truth": "MS Teams is the primary channel for official communication. Alternate channels like phone or WhatsApp are reserved for genuine emergencies only.",
+    "category": "HR"
+  },
+  {
+    "question": "How quickly am I expected to respond to work emails?",
+    "ground_truth": "You should acknowledge receipt of an email within 1 hour and provide a full response within 1 business day.",
+    "category": "HR"
+  },
+  {
+    "question": "How quickly should I respond to MS Teams messages during working hours?",
+    "ground_truth": "You should respond to MS Teams messages within 10 minutes during working hours whenever reasonably possible.",
+    "category": "HR"
+  },
+  {
+    "question": "What does the 'Be Right Back' status on MS Teams mean, and when should I use it?",
+    "ground_truth": "'Be Right Back' indicates a short break of 10–15 minutes and should be used whenever you step away briefly from your desk.",
+    "category": "HR"
+  },
+  {
+    "question": "What Teams status should I use if I'm logging off for the day or going on leave?",
+    "ground_truth": "You should set your MS Teams status to 'Offline with a status message' if you are logging out for the day or on leave.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I'll be away for more than two consecutive days?",
+    "ground_truth": "If you're on leave for two or more consecutive days, you should schedule an out-of-office auto-reply message, such as 'Unavailable as I will be traveling,' so colleagues know you're unreachable.",
+    "category": "HR"
+  },
+  {
+    "question": "Is attendance at daily scrum meetings mandatory?",
+    "ground_truth": "Yes, attendance at daily scrum meetings is compulsory for roles involved in scrum teams. If you cannot attend, you must inform your project manager in advance.",
+    "category": "HR"
+  },
+  {
+    "question": "How do I request planned leave?",
+    "ground_truth": "For planned leave, post in the 'Leave Plans' channel at least one week in advance and obtain approval from your manager so your workload can be redistributed appropriately.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I wake up sick and need to take unplanned leave?",
+    "ground_truth": "For unplanned sick leave, post in the 'Leave Plans' channel between 9:30–10:00 AM, or before your scrum meeting — whichever is earlier.",
+    "category": "HR"
+  },
+  {
+    "question": "What channel should I use if I just need to step away from my desk for an hour?",
+    "ground_truth": "For a short 1–2 hour absence, a late start, or any time you'll be away from your keyboard, update the 'Office Availability' channel and set your MS Teams status accordingly.",
+    "category": "HR"
+  },
+  {
+    "question": "What is compensatory off and how do I apply for it?",
+    "ground_truth": "Compensatory off is time off granted for extra hours worked (e.g., weekends or after-hours support). You may apply for it within 7 days of performing the extra work via the leave management system.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I carry forward unused compensatory off, and how long do I have to use it?",
+    "ground_truth": "Compensatory off must be used within 60 days from the date it is accrued. Unused compensatory off cannot be carried forward beyond that 60-day period, and it cannot be encashed.",
+    "category": "HR"
+  },
+  {
+    "question": "Who needs to approve my compensatory off request?",
+    "ground_truth": "Your compensatory off request must be approved by your reporting manager and should not impact project deliverables.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I have a medical emergency and need to take unplanned leave?",
+    "ground_truth": "In the event of a medical emergency, you should notify your manager as soon as possible, preferably via call or message, so necessary arrangements can be made.",
+    "category": "HR"
+  },
+  {
+    "question": "What tools am I expected to use for work-related communication while working from home?",
+    "ground_truth": "All work-related communication and document sharing while working from home should be conducted using approved collaboration tools such as MS Teams, and where applicable, Google Workspace or Zoom.",
+    "category": "HR"
+  },
+  {
+    "question": "How will my performance be monitored if I work from home?",
+    "ground_truth": "Your performance will be monitored through regular check-ins and reviews against clear deliverables and key performance indicators (KPIs) set by your manager, with constructive feedback provided along the way.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I use my personal phone or laptop to access sensitive company data remotely?",
+    "ground_truth": "No. Employees are required to use company-provided devices for all official work; personal devices should not be used to access sensitive company data while working remotely.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens if I repeatedly violate the Work From Home policy?",
+    "ground_truth": "Violating the WFH policy results in escalating consequences: a first violation typically leads to a verbal or written warning, a second violation can result in temporary suspension of WFH privileges, and a third violation may lead to permanent revocation of WFH privileges, requiring the employee to work from the office.",
+    "category": "HR"
+  },
+  {
+    "question": "Do I need approval to deviate from the standard WFH policy guidelines?",
+    "ground_truth": "Yes, any exception to the remote work policy guidelines requires written approval from management.",
+    "category": "HR"
+  },
+  {
+    "question": "Who does the Code of Conduct apply to?",
+    "ground_truth": "The Code of Conduct primarily applies to employees, but it may also apply to contractors, interns, and anyone representing the company, ensuring everyone associated with the organization upholds the same standards of behavior.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I witness a violation of the Code of Conduct?",
+    "ground_truth": "If you witness a violation of the Code of Conduct, you should report it to your supervisor, Human Resources, or through any official reporting channel provided by the company.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I share confidential company documents with a friend if they promise to keep it secret?",
+    "ground_truth": "No. Sharing confidential company documents with anyone outside the organization is strictly prohibited, regardless of any promise of secrecy, and is considered a serious breach of confidentiality.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens if I use confidential company information for personal gain?",
+    "ground_truth": "Using company information for personal gain or to benefit a third party is considered a serious violation of confidentiality policy and can lead to immediate termination of employment and possible legal action.",
+    "category": "HR"
+  },
+  {
+    "question": "What topics are covered in the POSH training I'll receive during onboarding?",
+    "ground_truth": "POSH training covers what constitutes harassment, reporting mechanisms and escalation channels, the roles and responsibilities of employees and management in prevention and response, and the complaint review and investigation process.",
+    "category": "HR"
+  },
+  {
+    "question": "How does the company handle a harassment complaint if I file one?",
+    "ground_truth": "All harassment complaints are handled with seriousness and confidentiality, investigated thoroughly, and addressed in accordance with applicable law and company policy.",
+    "category": "HR"
+  },
+  {
+    "question": "What criteria will be used to evaluate my performance?",
+    "ground_truth": "Performance is evaluated based on ownership, timeliness, and quality of work; initiative, dedication, and teamwork; upskilling efforts and depth of work knowledge; communication (particularly responsiveness on MS Teams), professionalism, and punctuality; trend of past performance and improvement over time; and openness to feedback and willingness to take responsibility.",
+    "category": "HR"
+  },
+  {
+    "question": "Who should I contact for payroll or benefits questions?",
+    "ground_truth": "You should reach out to the HR / Payroll Team directly for questions about payroll or benefits.",
+    "category": "HR"
+  },
+  {
+    "question": "When do my full employment benefits take effect?",
+    "ground_truth": "Full employment benefits and status typically take effect once you successfully complete your probation period, which is confirmed in writing by HR.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens during my probation period check-ins?",
+    "ground_truth": "During probation, your manager provides structured, frequent feedback, and a formal check-in generally occurs at the midpoint and end of probation to assess fit, performance, and any support you may need.",
+    "category": "HR"
+  },
+  {
+    "question": "Who should I contact if I have an IT equipment or access issue?",
+    "ground_truth": "For IT setup, equipment issues, or access requests, you should contact the IT Support/Helpdesk.",
+    "category": "HR"
+  },
+  {
+    "question": "Where can I find who to contact for day-to-day guidance on my role?",
+    "ground_truth": "For day-to-day role guidance, you should reach out to your reporting manager, as listed in the Key Contacts section of the Employee Onboarding Guide.",
+    "category": "HR"
+  },
+  {
+    "question": "Who does the Employee Handbook apply to?",
+    "ground_truth": "The handbook applies to all full-time, part-time, and contract employees of SiliconValleyTech Solutions, and, where explicitly noted, to interns and vendor personnel working on-site or on company systems.",
+    "category": "HR"
+  },
+  {
+    "question": "Is the Employee Handbook a legal employment contract?",
+    "ground_truth": "No. The handbook is not an employment contract and does not guarantee continued employment. If any provision conflicts with a signed individual employment agreement, the signed agreement governs unless prohibited by law.",
+    "category": "HR"
+  },
+  {
+    "question": "Who should I contact if I have a question about a policy in the handbook?",
+    "ground_truth": "You should contact the HR Department at hr@siliconvalleytech.com.",
+    "category": "HR"
+  },
+  {
+    "question": "What employment categories does SiliconValleyTech Solutions use?",
+    "ground_truth": "The company recognizes four categories: Full-Time Employees (40 hours/week, full benefits eligibility), Part-Time Employees (fewer than 30 hours/week, prorated or limited benefits), Contract/Temporary Employees (engaged for a defined project or period, generally not eligible for standard benefits unless stated otherwise), and Interns (engaged for a fixed learning period under a designated manager).",
+    "category": "HR"
+  },
+  {
+    "question": "Is my employment at SiliconValleyTech Solutions at-will?",
+    "ground_truth": "Yes, except where local law or an individual agreement provides otherwise. Either the employee or the company may end the employment relationship at any time, with or without cause or advance notice, subject to the notice period requirements described in the resignation and termination section.",
+    "category": "HR"
+  },
+  {
+    "question": "What does onboarding involve for new employees?",
+    "ground_truth": "New employees complete a structured onboarding program during their first two weeks, including IT and systems setup, benefits enrollment, review of the Employee Handbook, and mandatory compliance training covering the Code of Conduct, Anti-Harassment/POSH, Data Security, and Confidentiality. Completion is tracked by HR and is a condition of continued employment.",
+    "category": "HR"
+  },
+  {
+    "question": "What does the Code of Conduct expect from employees?",
+    "ground_truth": "Employees are expected to treat colleagues, clients, and partners with respect and professionalism, act with honesty and integrity in all business dealings, comply with applicable laws and internal policies, avoid activity that could seriously harm the company's reputation or operations, and promptly report known or suspected violations.",
+    "category": "HR"
+  },
+  {
+    "question": "How do I report a violation of the Code of Conduct?",
+    "ground_truth": "You can report it to your supervisor, the HR Department, or through the confidential reporting channel at ethics@siliconvalleytech.com. All reports are investigated thoroughly and confidentially, and retaliation against good-faith reporters is strictly prohibited.",
+    "category": "HR"
+  },
+  {
+    "question": "What consequences might I face for violating the Code of Conduct?",
+    "ground_truth": "Consequences depend on the severity and circumstances and can range from coaching and a formal warning to suspension or termination of employment. If illegal activity is involved, the company may pursue legal action and, where appropriate, notify law enforcement.",
+    "category": "HR"
+  },
+  {
+    "question": "How often is the Code of Conduct reviewed and is training required?",
+    "ground_truth": "The Code of Conduct is reviewed annually to stay aligned with evolving laws, industry standards, and company values, and all employees complete refresher training annually.",
+    "category": "HR"
+  },
+  {
+    "question": "Does SiliconValleyTech Solutions have an equal opportunity policy?",
+    "ground_truth": "Yes. The company is an equal opportunity employer and prohibits discrimination and harassment based on race, color, religion, sex, national origin, age, disability, genetic information, veteran status, sexual orientation, gender identity or expression, marital status, or any other characteristic protected by applicable law, across all aspects of employment.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I witness discrimination in the workplace?",
+    "ground_truth": "You should report it immediately to HR at hr@siliconvalleytech.com. Reports are handled confidentially, and retaliation against anyone who reports in good faith is strictly prohibited.",
+    "category": "HR"
+  },
+  {
+    "question": "What is the Prevention and Complaints Committee (PCC)?",
+    "ground_truth": "The PCC is the committee responsible for receiving and impartially investigating harassment complaints, including sexual harassment. It is composed of internal members and at least one external member with relevant legal or compliance expertise.",
+    "category": "HR"
+  },
+  {
+    "question": "How do I file a harassment complaint with the PCC?",
+    "ground_truth": "You may file a written complaint within three months of the incident, either by emailing pcc@siliconvalleytech.com or delivering it in person to any PCC member. Anonymous complaints are accepted as long as they include sufficient detail for the committee to act.",
+    "category": "HR"
+  },
+  {
+    "question": "How long does the PCC take to acknowledge and resolve a complaint?",
+    "ground_truth": "The PCC acknowledges a complaint within 3 working days, completes its inquiry within 90 days of receipt, and submits its findings and recommendations to management within 10 days of completing the inquiry.",
+    "category": "HR"
+  },
+  {
+    "question": "Is my identity kept confidential if I file a harassment complaint?",
+    "ground_truth": "Yes. All proceedings, records, and identities involved in a complaint are kept strictly confidential and shared only with personnel directly involved in resolving the matter.",
+    "category": "HR"
+  },
+  {
+    "question": "Will I face retaliation if I report a harassment complaint in good faith?",
+    "ground_truth": "No. Retaliation against a complainant, witness, or PCC member is strictly prohibited and will itself result in disciplinary action, up to and including termination.",
+    "category": "HR"
+  },
+  {
+    "question": "What information am I required to keep confidential as an employee?",
+    "ground_truth": "You must maintain the confidentiality of all proprietary, sensitive, or personal information obtained during employment, including business strategies, financial data, client information, source code, and employee records.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I share confidential company information with a coworker?",
+    "ground_truth": "Only if that coworker is an authorized individual and the sharing is necessary for business purposes. Disclosure to any unauthorized party, inside or outside the company, is prohibited unless required by law or approved in writing by management.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I'm not sure whether something is confidential?",
+    "ground_truth": "Treat it as confidential and consult your manager or HR before sharing it.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens if I'm legally required to disclose confidential company information, such as by subpoena?",
+    "ground_truth": "You should notify HR and Legal immediately so the company can ensure the disclosure is handled appropriately.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I accept a gift from a vendor?",
+    "ground_truth": "You may accept nominal gifts or ordinary business entertainment, such as a working lunch, but not gifts intended to influence a business decision. If a gift cannot be accepted, it should be declined or reported to HR, which will determine whether it should be returned, donated, shared with the team, or logged as a company asset.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I'm unsure whether a gift or invitation from a client is appropriate?",
+    "ground_truth": "Disclose the situation to HR before accepting.",
+    "category": "HR"
+  },
+  {
+    "question": "What are the standard working hours at SiliconValleyTech Solutions?",
+    "ground_truth": "Standard working hours are 9:00 AM to 6:00 PM local time, Monday through Friday, with a one-hour lunch break, unless a different schedule is specified in your offer letter or team agreement.",
+    "category": "HR"
+  },
+  {
+    "question": "Is attendance at daily stand-up meetings mandatory?",
+    "ground_truth": "Yes, daily stand-ups/scrum meetings are mandatory. If you're unable to attend, you must notify your manager or project lead in advance.",
+    "category": "HR"
+  },
+  {
+    "question": "How quickly am I expected to respond to an email at work?",
+    "ground_truth": "You should acknowledge an email within 1 hour and respond fully within 1 business day.",
+    "category": "HR"
+  },
+  {
+    "question": "How quickly am I expected to respond to a team chat message like Slack or Teams?",
+    "ground_truth": "You should respond within 10 minutes during working hours.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I need to step away from my desk for an hour during the workday?",
+    "ground_truth": "Post an update in your team's 'Availability' channel and update your status on the company messaging platform to reflect your unavailability.",
+    "category": "HR"
+  },
+  {
+    "question": "How far in advance do I need to request planned leave, such as vacation?",
+    "ground_truth": "You should submit your request through the leave management system and notify your team's 'Leave Plans' channel at least one week in advance, with your manager's approval, to allow for workload planning.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I wake up sick and need to take unplanned sick leave?",
+    "ground_truth": "Notify your manager and post in the 'Leave Plans' channel between 9:30–10:00 AM, or before your team's daily stand-up, whichever comes first.",
+    "category": "HR"
+  },
+  {
+    "question": "Where can I find the exact number of casual, sick, and annual leave days I'm entitled to?",
+    "ground_truth": "Specific leave types and accrual schedules, such as casual leave, sick leave, earned/annual leave, parental leave, and bereavement leave, are detailed in the Benefits Guide issued at onboarding and updated annually, rather than in the handbook itself.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I'll be away for more than two consecutive days?",
+    "ground_truth": "Set an out-of-office message and coordinate handoff of your critical responsibilities with your manager.",
+    "category": "HR"
+  },
+  {
+    "question": "How is overtime calculated?",
+    "ground_truth": "Overtime applies only to hours worked beyond your regular shift and is calculated hourly, rounded to the nearest half hour. Overtime performed on weekends or public holidays is calculated separately and requires prior approval from your manager.",
+    "category": "HR"
+  },
+  {
+    "question": "How do I request compensatory off after working extra hours?",
+    "ground_truth": "You must submit your request within 7 days of performing the extra work, through the company's leave management system, with your reporting manager approving and HR copied for record-keeping. Manager approval by email alone is not sufficient — it must also be formally logged and approved in the leave management system before you take the time off.",
+    "category": "HR"
+  },
+  {
+    "question": "How long do I have to use compensatory off once it's approved?",
+    "ground_truth": "Approved compensatory off must be used within 60 days of accrual. Unused comp off lapses after this period and cannot be carried forward or encashed, except in exceptional circumstances approved by management.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I combine compensatory off with other types of leave?",
+    "ground_truth": "Yes, comp off may be combined with other leave types, but not with more than one additional leave type at a time.",
+    "category": "HR"
+  },
+  {
+    "question": "Are managers eligible for compensatory off?",
+    "ground_truth": "Employees in leadership/managerial roles are generally not eligible for compensatory off unless specifically approved by the CEO.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I work remotely, and how do I get approved?",
+    "ground_truth": "Remote work arrangements are supported where the role and business needs allow, but must be approved by your manager and, where applicable, HR. Eligibility depends on role requirements, team needs, and individual performance.",
+    "category": "HR"
+  },
+  {
+    "question": "What am I responsible for while working remotely?",
+    "ground_truth": "You must maintain a secure, reliable internet connection and a professional, distraction-free workspace; remain reachable and responsive during core working hours; attend all scheduled meetings, stand-ups, and check-ins as if working on-site; and safeguard company equipment and data per the IT Security policy.",
+    "category": "HR"
+  },
+  {
+    "question": "Can my remote work privileges be revoked?",
+    "ground_truth": "Yes. Repeated underperformance or violation of remote work guidelines may result in a verbal or written warning, additional oversight, or, in serious or repeated cases, revocation of remote work privileges, though employees generally receive feedback and an opportunity to improve first.",
+    "category": "HR"
+  },
+  {
+    "question": "What criteria are used to evaluate my performance?",
+    "ground_truth": "Performance is evaluated based on ownership, timeliness, and quality of work; initiative, dedication, and teamwork; continuous learning and role-specific knowledge; communication effectiveness, professionalism, and punctuality; trajectory of improvement based on prior reviews; and openness to feedback and accountability for outcomes.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens if I damage company equipment before I return it?",
+    "ground_truth": "You should notify your manager and IT immediately. The company may assess repair or replacement costs, which, depending on the circumstances, may be deducted from your final settlement.",
+    "category": "HR"
+  },
+  {
+    "question": "Do I need proof of wrongdoing to file a whistleblower report?",
+    "ground_truth": "No. You do not need proof to report a suspicion — reporting allows the company to investigate and determine the facts.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens if I knowingly file a false whistleblower report?",
+    "ground_truth": "Knowingly filing a false or misleading report is a serious violation of the Whistleblower Policy and may itself result in disciplinary action, up to and including termination.",
+    "category": "HR"
+  },
+  {
+    "question": "What is the notice period if I want to resign?",
+    "ground_truth": "You should submit written notice to your manager and HR, consistent with the notice period specified in your employment agreement, which is typically 30 days for full-time employees unless otherwise stated.",
+    "category": "HR"
+  },
+  {
+    "question": "What do I need to do before my last working day if I resign?",
+    "ground_truth": "You need to complete a knowledge-transfer and handover plan with your manager, return all company assets in good condition by your last working day (or within the timeframe communicated by HR), and complete an exit interview with HR.",
+    "category": "HR"
+  },
+  {
+    "question": "Who can approve an exception to a policy in the handbook?",
+    "ground_truth": "Any exception must be approved jointly by the HR Head and the relevant department head.",
+    "category": "HR"
+  },
+  {
+    "question": "Do I need to formally acknowledge that I've read the handbook?",
+    "ground_truth": "Yes, all employees are required to acknowledge, in writing or via the company's HR system, that they have received, read, understood, and agree to comply with the Employee Handbook, and this acknowledgement is renewed whenever a material update is issued.",
+    "category": "HR"
+  },
+  {
+    "question": "How many casual leaves do I get per year?",
+    "ground_truth": "Casual Leave entitlement starts at 10 days per year for employees with 0-1 year of tenure and increases with tenure, up to 25 days per year for employees with 8+ years of service.",
+    "category": "HR"
+  },
+  {
+    "question": "How many casual leaves am I entitled to if I have completed 6 years with the company?",
+    "ground_truth": "Employees with 5-8 years of tenure are entitled to 21 days of Casual Leave per year.",
+    "category": "HR"
+  },
+  {
+    "question": "Does my casual leave entitlement increase automatically as I stay longer with the company?",
+    "ground_truth": "Yes, Casual Leave entitlement increases automatically based on completed years of service according to the tenure slabs defined in the policy, effective from the employee's work anniversary month.",
+    "category": "HR"
+  },
+  {
+    "question": "When is Casual Leave credited to my leave balance?",
+    "ground_truth": "Casual Leave is credited at the start of each calendar year, or pro-rated at the start of employment for new joiners.",
+    "category": "HR"
+  },
+  {
+    "question": "Am I eligible for casual leave while on probation?",
+    "ground_truth": "Yes, employees on probation are eligible for Casual Leave on a pro-rata basis, subject to manager approval, though they may be restricted from taking more than 1-2 consecutive days without HR consultation.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I take more than 3 consecutive days of casual leave?",
+    "ground_truth": "Casual Leave beyond 3 consecutive days requires additional approval from the department head, in addition to the reporting manager's approval.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I combine casual leave with sick leave to extend my time off?",
+    "ground_truth": "Casual Leave cannot be combined with Sick Leave or Earned Leave to extend a period beyond what is otherwise approved, except with explicit manager and HR approval.",
+    "category": "HR"
+  },
+  {
+    "question": "How far in advance do I need to apply for planned casual leave?",
+    "ground_truth": "Planned Casual Leave should be submitted, and the 'Leave Plans' channel updated, at least 5-7 working days in advance.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I need unplanned casual leave on short notice?",
+    "ground_truth": "For unplanned or emergency leave, inform your reporting manager and update the 'Leave Plans' channel as early as possible, ideally between 9:30-10:00 AM or before the daily scrum, and regularize the leave in the LMS upon return.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I carry forward my unused casual leave to next year?",
+    "ground_truth": "Yes, a maximum of 5 unused Casual Leave days may be carried forward to the next calendar year. Any balance beyond this cap lapses on December 31.",
+    "category": "HR"
+  },
+  {
+    "question": "Is there a deadline to use my carried-forward casual leave?",
+    "ground_truth": "Carried-forward Casual Leave must be utilized within the first 6 months (by June 30) of the following year, after which it lapses.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I encash my unused casual leave while I am still employed?",
+    "ground_truth": "No, Casual Leave is not eligible for encashment during active employment.",
+    "category": "HR"
+  },
+  {
+    "question": "If I resign, will my unused casual leave be paid out?",
+    "ground_truth": "At full and final settlement, unused Casual Leave up to the carry-forward cap of 5 days may be encashed at the employee's per-day basic salary rate, subject to management approval. Any balance beyond this cap is forfeited.",
+    "category": "HR"
+  },
+  {
+    "question": "How many sick leaves do I get per year?",
+    "ground_truth": "Employees are entitled to 8 days of Sick Leave per calendar year.",
+    "category": "HR"
+  },
+  {
+    "question": "Do I need a medical certificate to take sick leave?",
+    "ground_truth": "A medical certificate from a registered medical practitioner is required only if Sick Leave is taken for 3 or more consecutive days, and must be submitted to HR upon return to work.",
+    "category": "HR"
+  },
+  {
+    "question": "How should I inform my manager if I am taking sick leave?",
+    "ground_truth": "Since sick leave is typically unplanned, you should inform your reporting manager as early as possible, ideally between 9:30-10:00 AM or before the daily scrum, and apply for the leave in the LMS on the day of leave or upon return.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I carry forward unused sick leaves and encash them?",
+    "ground_truth": "Unused Sick Leave, up to a maximum of 8 days, can be carried forward to the following year (capped at an accumulated total of 16 days), but Sick Leave cannot be encashed under any circumstances, whether during employment or at separation.",
+    "category": "HR"
+  },
+  {
+    "question": "What is the maximum sick leave balance I can accumulate?",
+    "ground_truth": "The accumulated Sick Leave balance, including carried-forward days plus the new year's entitlement, cannot exceed 16 days at any time. Any excess is forfeited at year-end.",
+    "category": "HR"
+  },
+  {
+    "question": "Will I be paid for my unused sick leave if I resign?",
+    "ground_truth": "No, unused Sick Leave balances are forfeited upon resignation, termination, or retirement, except where required otherwise by applicable local labor law.",
+    "category": "HR"
+  },
+  {
+    "question": "How many earned leaves do I get per year?",
+    "ground_truth": "Employees are entitled to 15 days of Earned Leave (Privilege Leave) per calendar year.",
+    "category": "HR"
+  },
+  {
+    "question": "How does earned leave accrue during the year?",
+    "ground_truth": "Earned Leave accrues monthly at the rate of 1.25 days per month, credited at the end of each month, rather than as a lump sum at the start of the year.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I take earned leave while I am on probation?",
+    "ground_truth": "Earned Leave continues to accrue during probation, but employees on probation are generally not eligible to avail it until they are confirmed.",
+    "category": "HR"
+  },
+  {
+    "question": "How far in advance should I apply for earned leave?",
+    "ground_truth": "Earned Leave should generally be applied for at least 2 weeks in advance, given its use for longer planned absences.",
+    "category": "HR"
+  },
+  {
+    "question": "Is there a minimum number of days I should take when using earned leave?",
+    "ground_truth": "A minimum of 3 consecutive working days is recommended per instance of Earned Leave to encourage genuine rest, though shorter durations may be approved at the manager's discretion.",
+    "category": "HR"
+  },
+  {
+    "question": "What is the longest earned leave I can take without senior management approval?",
+    "ground_truth": "No more than 15 consecutive calendar days of Earned Leave may be availed at one time without senior management approval.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I carry forward my unused earned leave to the next year?",
+    "ground_truth": "Yes, unused Earned Leave may be carried forward up to a maximum accumulated balance of 45 days. Any balance beyond this cap lapses at year-end unless a pending encashment request has been approved.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I encash my earned leave while I'm still working here?",
+    "ground_truth": "Yes, employees may encash up to 10 days of Earned Leave per calendar year, provided a minimum balance of 15 days is retained after encashment, subject to HR/Finance approval.",
+    "category": "HR"
+  },
+  {
+    "question": "How is earned leave encashment calculated?",
+    "ground_truth": "Encashment is calculated based on the employee's basic salary at the time of the request, using the formula (Basic Salary ÷ 30) × Number of days encashed.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens to my unused earned leave if I resign?",
+    "ground_truth": "At full and final settlement, all unused Earned Leave, up to the accumulated cap of 45 days, is compulsorily encashed and paid out along with final dues.",
+    "category": "HR"
+  },
+  {
+    "question": "How many weeks of maternity leave am I entitled to?",
+    "ground_truth": "Eligible female employees are entitled to 24 weeks (168 days) of paid Maternity Leave.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I take part of my maternity leave before my delivery date?",
+    "ground_truth": "Yes, up to 8 weeks of Maternity Leave may be availed before the expected date of delivery, with the remainder taken after delivery, subject to medical advice.",
+    "category": "HR"
+  },
+  {
+    "question": "What is my maternity leave entitlement if I already have two children?",
+    "ground_truth": "For employees who already have two or more surviving children, the statutory Maternity Leave entitlement may be limited to 12 weeks (6 weeks pre-delivery and 6 weeks post-delivery), as confirmed by HR case-by-case.",
+    "category": "HR"
+  },
+  {
+    "question": "Am I eligible for maternity leave if I adopt a child?",
+    "ground_truth": "Yes, in case of adoption of a child below the age of three months, or for commissioning mothers through surrogacy, eligible employees are entitled to 12 weeks of Maternity Leave from the date the child is handed over.",
+    "category": "HR"
+  },
+  {
+    "question": "Will I receive my full salary during maternity leave?",
+    "ground_truth": "Yes, Maternity Leave is paid at the employee's full average salary for the entire duration of leave, as prescribed under statute.",
+    "category": "HR"
+  },
+  {
+    "question": "Does maternity leave get deducted from my earned leave balance?",
+    "ground_truth": "No, Maternity Leave does not count against Casual, Sick, or Earned Leave balances and is tracked as a separate leave category.",
+    "category": "HR"
+  },
+  {
+    "question": "What leave am I entitled to if I have a miscarriage?",
+    "ground_truth": "Employees experiencing a miscarriage or medical termination of pregnancy are entitled to 6 weeks of paid leave immediately following the event, on production of medical documentation.",
+    "category": "HR"
+  },
+  {
+    "question": "Are nursing breaks provided after I return from maternity leave?",
+    "ground_truth": "Yes, until the child turns one year old, eligible employees are entitled to two nursing breaks during the workday, in addition to standard breaks.",
+    "category": "HR"
+  },
+  {
+    "question": "What document do I need to submit to apply for maternity leave?",
+    "ground_truth": "You must submit a formal Maternity Leave application through the LMS along with a medical certificate confirming the expected date of delivery, at least 8-10 weeks prior to the intended start of leave where feasible.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I carry forward any unused portion of my maternity leave?",
+    "ground_truth": "No, Maternity Leave is a statutory entitlement tied to a specific event and does not accrue, carry forward, or get encashed.",
+    "category": "HR"
+  },
+  {
+    "question": "How many days of paternity leave do I get?",
+    "ground_truth": "Eligible male employees are entitled to 2 weeks (10 working days) of paid Paternity Leave.",
+    "category": "HR"
+  },
+  {
+    "question": "Within what time frame must I use my paternity leave?",
+    "ground_truth": "Paternity Leave must be availed within a defined window, typically within 3 months of the child's birth or adoptive placement.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I split my paternity leave into multiple periods?",
+    "ground_truth": "Yes, Paternity Leave may be availed in a single continuous block or split into a maximum of two instalments within the 3-month window, subject to manager approval.",
+    "category": "HR"
+  },
+  {
+    "question": "Is paternity leave paid at my full salary?",
+    "ground_truth": "Yes, Paternity Leave is paid at the employee's full regular salary.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I carry forward unused paternity leave to use later?",
+    "ground_truth": "No, Paternity Leave does not carry forward beyond the eligibility window (typically 3 months from the birth/adoption date); any unused portion after this window lapses.",
+    "category": "HR"
+  },
+  {
+    "question": "How do I apply for compensatory off?",
+    "ground_truth": "You must email your reporting manager, with HR in CC, describing the task and extra hours worked, within 7 days of performing the extra work. After receiving email approval, you must also formally apply for the Compensatory Off in the company's LMS, as email approval alone is not an official record.",
+    "category": "HR"
+  },
+  {
+    "question": "Am I eligible for compensatory off if I am a manager?",
+    "ground_truth": "Employees in managerial or leadership roles are generally not eligible for Compensatory Off, unless specifically approved by the CEO.",
+    "category": "HR"
+  },
+  {
+    "question": "How long do I have to use my compensatory off once it is approved?",
+    "ground_truth": "Once granted and approved in the LMS, Compensatory Off must be availed within 30 days from the date of approval.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I encash my unused compensatory off?",
+    "ground_truth": "No, Compensatory Off is strictly not eligible for encashment under any circumstances. It must be availed within the stipulated window or it will lapse.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I combine compensatory off with other types of leave?",
+    "ground_truth": "Yes, Compensatory Off can be combined with other leave types such as Casual Leave or Earned Leave, but it cannot be combined with more than two leave types at a time.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens if I forget to request my compensatory off within 7 days of working extra hours?",
+    "ground_truth": "If you do not submit your Compensatory Off request within 7 days of performing the extra work, you may forfeit eligibility for that Compensatory Off, unless management provides an exception.",
+    "category": "HR"
+  },
+  {"question": "How many calendar days do new employees have to enroll in medical, dental, and vision benefits?", "ground_truth": "New employees have 30 calendar days from their hire date to enroll in medical, dental, and vision benefits through the Benefits Portal.", "category": "HR"},
+  {"question": "If I enroll within the 30-day new-hire window, when does my coverage actually start?", "ground_truth": "Coverage is effective retroactively to the employee's first day of employment once enrollment is completed within the 30-day window.", "category": "HR"},
+  {"question": "What happens if I miss the 30-day new-hire enrollment window?", "ground_truth": "Employees who do not enroll within the 30-day new-hire window must wait until the annual Open Enrollment period unless they experience a Qualifying Life Event.", "category": "HR"},
+  {"question": "Is there a waiting period before my medical, dental, or vision coverage begins?", "ground_truth": "No, there is no waiting period for medical, dental, or vision coverage; coverage begins on the employee's date of hire, provided enrollment is completed within the new-hire enrollment window.", "category": "HR"},
+  {"question": "Which medical plan options are available and who is the insurance carrier?", "ground_truth": "The Company offers three medical plan tiers through Anthem Blue Cross: PPO Base, PPO Plus, and HDHP + HSA.", "category": "HR"},
+  {"question": "What is the employee monthly premium for the HDHP + HSA plan?", "ground_truth": "The employee monthly premium for the HDHP + HSA plan is $15.", "category": "HR"},
+  {"question": "What is the individual deductible under the PPO Plus plan?", "ground_truth": "The individual deductible under the PPO Plus plan is $750.", "category": "HR"},
+  {"question": "Do I have to pay anything for dental coverage if I only enroll myself?", "ground_truth": "No, dental coverage through Delta Dental is offered at no cost to the employee for employee-only coverage; dependent coverage is available at an additional cost.", "category": "HR"},
+  {"question": "Who administers the vision benefit?", "ground_truth": "Vision coverage is provided through VSP, offered at no cost to the employee for employee-only coverage.", "category": "HR"},
+  {"question": "When does the annual Open Enrollment period take place?", "ground_truth": "Open Enrollment occurs each year from November 1 through November 15.", "category": "HR"},
+  {"question": "When do elections made during Open Enrollment take effect?", "ground_truth": "Elections made during Open Enrollment take effect on January 1 of the following year.", "category": "HR"},
+  {"question": "What happens if I don't make any changes during Open Enrollment?", "ground_truth": "Employees who take no action during Open Enrollment will have their current elections automatically renewed, except for FSA elections, which do not roll over and must be re-elected annually.", "category": "HR"},
+  {"question": "What counts as a Qualifying Life Event that lets me change my benefits mid-year?", "ground_truth": "Qualifying Life Events include marriage, divorce, birth or adoption of a child, loss of other coverage, or a dependent's loss of eligibility.", "category": "HR"},
+  {"question": "How long do I have to submit a benefits change after a Qualifying Life Event?", "ground_truth": "Employees must submit the QLE change request through the Benefits Portal, along with supporting documentation, within 30 calendar days of the event date.", "category": "HR"},
+  {"question": "What happens if I submit my Qualifying Life Event change request after 30 days?", "ground_truth": "Changes submitted after 30 days will not be processed until the next Open Enrollment period.", "category": "HR"},
+  {"question": "Does the Company contribute to my HSA if I'm on the HDHP plan?", "ground_truth": "Yes, the Company contributes $500 annually for employee-only HDHP coverage and $1,000 annually for family HDHP coverage, deposited in two equal installments in January and July.", "category": "HR"},
+  {"question": "What is the 2026 IRS contribution limit for the Healthcare FSA mentioned in the guide?", "ground_truth": "The 2026 IRS limit for the Healthcare FSA is $3,300.", "category": "HR"},
+  {"question": "What is the Dependent Care FSA contribution limit?", "ground_truth": "The Dependent Care FSA limit is $5,000 per household.", "category": "HR"},
+  {"question": "When am I automatically enrolled in the Company's 401(k) plan?", "ground_truth": "Regular full-time employees are automatically enrolled in the 401(k) plan on the first day of the month following 30 days of employment, at a default contribution rate of 3% of eligible compensation.", "category": "HR"},
+  {"question": "Can I opt out of automatic 401(k) enrollment or change my contribution rate?", "ground_truth": "Yes, employees can opt out or change their contribution rate through the Fidelity NetBenefits portal.", "category": "HR"},
+  {"question": "What is the Company's 401(k) matching formula?", "ground_truth": "The Company matches 100% of the first 3% and 50% of the next 2% of employee contributions, for a maximum match of 4% of eligible compensation.", "category": "HR"},
+  {"question": "Are my own 401(k) contributions immediately vested?", "ground_truth": "Yes, employee contributions are always 100% vested.", "category": "HR"},
+  {"question": "How long does it take for the Company's 401(k) match to become fully vested?", "ground_truth": "The Company match becomes 100% vested after 4 years of service, following a graded schedule of 25% at 1 year, 50% at 2 years, and 75% at 3 years.", "category": "HR"},
+  {"question": "When do part-time employees become eligible for the 401(k) plan?", "ground_truth": "Regular part-time employees become eligible for the 401(k) plan after completing 1,000 hours of service within a 12-month period.", "category": "HR"},
+  {"question": "How many PTO days do employees with 4 years of service accrue annually?", "ground_truth": "Employees with 3–5 years of service accrue 20 days of PTO annually, which is the tier that covers 4 years of service.", "category": "HR"},
+  {"question": "How many PTO days do employees with 6 or more years of service get per year?", "ground_truth": "Employees with 6+ years of service accrue 25 days of PTO annually.", "category": "HR"},
+  {"question": "When can a new employee begin using their accrued PTO?", "ground_truth": "PTO begins accruing from the first day of employment but may not be used until the employee has completed 90 calendar days of service, except for Company-approved holiday closures.", "category": "HR"},
+  {"question": "How much unused PTO can I carry over into the next calendar year?", "ground_truth": "Employees may carry over up to 40 hours (5 days) of unused PTO into the following calendar year.", "category": "HR"},
+  {"question": "Can I carry forward more than 40 hours of PTO in special circumstances?", "ground_truth": "Yes, if an employee submits a documented request to HR by December 1 citing denied leave requests due to business needs, HR may approve an extended carryover of up to 80 hours.", "category": "HR"},
+  {"question": "Is unused PTO paid out when I leave the Company?", "ground_truth": "Yes, upon separation, unused accrued PTO is paid out at the employee's final base rate of pay, consistent with California law.", "category": "HR"},
+  {"question": "How far in advance do I need to request planned PTO?", "ground_truth": "PTO requests must be submitted through the HR Portal at least 5 business days in advance for planned absences.", "category": "HR"},
+  {"question": "What should I do if I need to take an unplanned sick day?", "ground_truth": "For unplanned absences, employees must notify their manager before the start of their normal workday and formally log the absence in the HR Portal within 24 hours of returning to work.", "category": "HR"},
+  {"question": "How much paid sick leave do I accrue?", "ground_truth": "Employees accrue 1 hour of paid sick leave for every 30 hours worked, up to a maximum of 48 hours per year.", "category": "HR"},
+  {"question": "Do I need to give advance notice to use sick leave?", "ground_truth": "No, sick leave may be used for the employee's own illness or to care for an immediate family member and does not require advance notice.", "category": "HR"},
+  {"question": "How many weeks of paid parental leave does the Company offer?", "ground_truth": "Eligible employees receive 16 weeks of fully paid parental leave following the birth, adoption, or foster placement of a child.", "category": "HR"},
+  {"question": "What are the eligibility requirements for parental leave?", "ground_truth": "Employees must have completed 12 months of service and worked at least 1,250 hours in the preceding 12 months to be eligible for parental leave.", "category": "HR"},
+  {"question": "How much advance notice must I give before starting parental leave?", "ground_truth": "Employees must provide written notice to HR at least 30 days before the anticipated leave start date, or as soon as practicable in the case of premature birth or unforeseeable placement.", "category": "HR"},
+  {"question": "Can I split my parental leave into more than one block?", "ground_truth": "Yes, with manager and HR approval, parental leave may be taken in two blocks within the first 12 months after the qualifying event.", "category": "HR"},
+  {"question": "How many weeks of job-protected leave does FMLA/CFRA provide?", "ground_truth": "Eligible employees may take up to 12 weeks of unpaid, job-protected leave in a rolling 12-month period under FMLA/CFRA.", "category": "HR"},
+  {"question": "How long do I have to submit medical certification for FMLA/CFRA leave?", "ground_truth": "Employees must submit a completed medical certification form to HR within 15 calendar days of receiving the leave request paperwork.", "category": "HR"},
+  {"question": "Do my health benefits continue while I'm on FMLA/CFRA leave?", "ground_truth": "Yes, group health benefits continue during FMLA/CFRA leave under the same terms as if the employee were actively working.", "category": "HR"},
+  {"question": "What percentage of my salary does Short-Term Disability cover, and for how long?", "ground_truth": "Short-Term Disability replaces 60% of base salary for up to 26 weeks, following a 7-calendar-day elimination period.", "category": "HR"},
+  {"question": "What is the maximum monthly benefit under Long-Term Disability?", "ground_truth": "Long-Term Disability replaces 60% of base salary after 26 weeks of continuous disability, up to a monthly maximum of $10,000.", "category": "HR"},
+  {"question": "How many paid bereavement days do I get for the death of an immediate family member?", "ground_truth": "Employees receive 5 paid days of bereavement leave for the death of an immediate family member such as a spouse, domestic partner, child, parent, or sibling.", "category": "HR"},
+  {"question": "How many paid bereavement days are provided for extended family members?", "ground_truth": "Employees receive 2 paid days of bereavement leave for the death of an extended family member, such as a grandparent, aunt/uncle, or in-law.", "category": "HR"},
+  {"question": "Do I have to pay for Basic Life and AD&D insurance?", "ground_truth": "No, Basic Life and AD&D insurance is provided at no cost to all regular full-time employees, equal to 1x annual base salary, up to a maximum of $500,000.", "category": "HR"},
+  {"question": "How many free counseling sessions do I get through the Employee Assistance Program?", "ground_truth": "The EAP provides up to 8 free confidential counseling sessions per issue, per year, through Lyra Health.", "category": "HR"},
+  {"question": "What is the home office stipend for approved remote employees?", "ground_truth": "Remote or hybrid employees receive a one-time $500 home office setup stipend within their first 60 days, plus an ongoing $75 monthly stipend.", "category": "HR"},
+  {"question": "How much is the annual Learning & Development budget per employee?", "ground_truth": "Each employee has an annual Learning & Development budget of $2,000 for job-related courses, certifications, conferences, or books, which does not carry over to the following year.", "category": "HR"},
+  {"question": "How much can I claim monthly for wellness expenses like a gym membership?", "ground_truth": "Employees may submit for reimbursement of up to $50 per month for gym memberships, fitness classes, or wellness app subscriptions, with a valid receipt submitted within 60 days.", "category": "HR"},
+  {
+    "question": "How often do I get paid?",
+    "ground_truth": "Employees are paid semi-monthly, on the 15th and the last business day of each month.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens if payday falls on a weekend or holiday?",
+    "ground_truth": "If a scheduled payday falls on a weekend or a company-observed holiday, payment will be issued on the preceding business day.",
+    "category": "HR"
+  },
+  {
+    "question": "What time period does my paycheck on the 15th cover?",
+    "ground_truth": "The 15th payday covers work performed from the 1st through the 15th of the current month.",
+    "category": "HR"
+  },
+  {
+    "question": "What time period does my last-business-day paycheck cover?",
+    "ground_truth": "The last business day payday covers work performed from the 16th through the last calendar day of the month.",
+    "category": "HR"
+  },
+  {
+    "question": "How is my salary paid to me?",
+    "ground_truth": "All employees are paid via direct deposit to the bank account(s) provided during onboarding.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I split my paycheck between two different bank accounts?",
+    "ground_truth": "Yes, employees may split direct deposit across up to two accounts. Account changes must be submitted through the HR/Payroll system at least 5 business days before the next payday to take effect that cycle.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I request a paper check instead of direct deposit?",
+    "ground_truth": "Paper checks are not issued except in cases of documented direct deposit failure, at HR's discretion.",
+    "category": "HR"
+  },
+  {
+    "question": "When can I view my pay stub before payday?",
+    "ground_truth": "Digital pay stubs are available no later than one business day before each payday through the employee self-service payroll portal.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I notice an error on my pay stub?",
+    "ground_truth": "Employees should review each pay stub promptly and report any discrepancy to Payroll within 10 business days of the pay date.",
+    "category": "HR"
+  },
+  {
+    "question": "What components make up my total compensation?",
+    "ground_truth": "Total compensation is composed of base salary, variable/bonus pay, a benefits allowance, retirement contribution (401(k) match), equity compensation (where applicable), and any role-specific allowances or stipends.",
+    "category": "HR"
+  },
+  {
+    "question": "Is my bonus included when calculating my overtime pay?",
+    "ground_truth": "No, base salary is the amount used to calculate overtime for non-exempt employees, not bonus or variable pay.",
+    "category": "HR"
+  },
+  {
+    "question": "When is my performance bonus paid out?",
+    "ground_truth": "Bonus payouts are subject to individual and company performance and are paid out within 60 days of the close of the applicable performance period.",
+    "category": "HR"
+  },
+  {
+    "question": "Where can I see a full breakdown of my salary structure?",
+    "ground_truth": "A full breakdown of an individual employee's salary structure is available at any time through the employee self-service portal or by request to Payroll.",
+    "category": "HR"
+  },
+  {
+    "question": "Am I eligible for overtime pay?",
+    "ground_truth": "Overtime applies only to non-exempt employees.",
+    "category": "HR"
+  },
+  {
+    "question": "How is my overtime calculated?",
+    "ground_truth": "Overtime is calculated on an hourly basis, rounded to the nearest half hour, and only hours worked beyond the regular shift count toward overtime.",
+    "category": "HR"
+  },
+  {
+    "question": "Do I need approval to work overtime on a weekend?",
+    "ground_truth": "Yes, overtime worked on weekends or public holidays is calculated separately from standard overtime and requires prior written approval from the employee's manager.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens if I falsify my overtime hours?",
+    "ground_truth": "Misuse or falsification of overtime claims will result in disciplinary action, up to and including termination.",
+    "category": "HR"
+  },
+  {
+    "question": "How do I request compensatory time off?",
+    "ground_truth": "To request compensatory off, the employee must email their reporting manager (with HR copied for record-keeping) describing the task performed within 7 days of performing the extra work, and then formally submit the request through the company's leave management system.",
+    "category": "HR"
+  },
+  {
+    "question": "How long do I have to use compensatory off before it expires?",
+    "ground_truth": "Approved compensatory off must be used within 60 days of accrual, after which it lapses.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I carry forward or encash unused compensatory off?",
+    "ground_truth": "No, unused compensatory off cannot be carried forward or encashed, except in exceptional circumstances approved by management.",
+    "category": "HR"
+  },
+  {
+    "question": "As a manager, am I eligible for compensatory off?",
+    "ground_truth": "Employees in management or leadership roles are generally not eligible for compensatory off unless specifically approved by the CEO.",
+    "category": "HR"
+  },
+  {
+    "question": "What kinds of deductions are taken from my paycheck?",
+    "ground_truth": "Standard deductions include federal, state, and local income tax withholding, Social Security and Medicare (FICA) contributions, employee-elected benefit contributions, court-ordered deductions such as wage garnishments, and repayment of outstanding advances or unreturned company assets where applicable.",
+    "category": "HR"
+  },
+  {
+    "question": "When do I need to complete a tax withholding form?",
+    "ground_truth": "All employees must complete a Form W-4 at the time of hire to establish federal income tax withholding elections; state tax withholding forms are collected concurrently where applicable.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I change my tax withholding elections during the year?",
+    "ground_truth": "Yes, employees may update their W-4 or state withholding elections at any time through the employee self-service payroll portal. Changes submitted by the 1st or the 16th of the month take effect on the next applicable payday; changes submitted after these cutoffs apply to the following pay period.",
+    "category": "HR"
+  },
+  {
+    "question": "When will I receive my W-2?",
+    "ground_truth": "Payroll issues Form W-2 to all employees by January 31 of each year for the prior tax year, available electronically through the payroll portal and by mail upon request.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I find an error on my W-2?",
+    "ground_truth": "Errors identified on a W-2 or in withholding history should be reported to Payroll within 30 days of discovery so a corrected form (W-2c) can be issued if needed.",
+    "category": "HR"
+  },
+  {
+    "question": "Can HR or Payroll give me personal tax advice?",
+    "ground_truth": "No, Payroll and HR can explain the tax declaration process but cannot provide individual tax advice; employees should consult a qualified tax advisor.",
+    "category": "HR"
+  },
+  {
+    "question": "What is the standard vesting schedule for my stock options?",
+    "ground_truth": "Equity grants vest over 4 years with a 1-year cliff: no shares vest before the first anniversary of the grant date, 25% of the grant vests at the 1-year cliff, and the remaining 75% vests in equal monthly installments over the following 36 months.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens to my unvested stock options if I leave the company?",
+    "ground_truth": "Any unvested options or RSUs are forfeited immediately upon separation from the company, regardless of the reason for separation, unless otherwise stated in an individual agreement or required by law.",
+    "category": "HR"
+  },
+  {
+    "question": "How long do I have to exercise my vested stock options after I leave the company?",
+    "ground_truth": "Vested stock options must be exercised within 90 days of separation from the company, after which unexercised vested options are forfeited, except where a longer post-termination exercise window is specified in the individual grant agreement.",
+    "category": "HR"
+  },
+  {
+    "question": "Does my equity vest faster if the company is acquired?",
+    "ground_truth": "Standard grants do not include automatic vesting acceleration. Any acceleration applies only if explicitly provided for in the employee's grant agreement or a separate written agreement.",
+    "category": "HR"
+  },
+  {
+    "question": "Where can I check my current vested and unvested equity balance?",
+    "ground_truth": "Employees can view their current vested/unvested balance and vesting schedule at any time through the company's equity management platform.",
+    "category": "HR"
+  },
+  {
+    "question": "How long does it take to get reimbursed for a business expense?",
+    "ground_truth": "Approved business expenses are reimbursed separately from regular payroll, on a rolling basis, typically within 10 business days of a properly submitted and approved expense report.",
+    "category": "HR"
+  },
+  {
+    "question": "What is the deadline to submit an expense report?",
+    "ground_truth": "Expense claims must be submitted through the company's expense management system with itemized receipts within 30 days of the expense being incurred.",
+    "category": "HR"
+  },
+  {
+    "question": "When will I get my first paycheck as a new hire?",
+    "ground_truth": "New employees receive their first payment on the next regularly scheduled payday following their start date, prorated for any partial pay period worked.",
+    "category": "HR"
+  },
+  {
+    "question": "When will I receive my final paycheck after I resign?",
+    "ground_truth": "Final pay, including any earned but unused leave payable under company policy, is issued on the next regular payday or as required by applicable state law, whichever is earlier.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens if I don't return my company laptop when I leave?",
+    "ground_truth": "Any outstanding company assets must be returned in good condition by the employee's last working day; the value of any unreturned or damaged assets may be deducted from the final settlement.",
+    "category": "HR"
+  },
+  {
+    "question": "Is it okay to share my salary information with coworkers to pressure management?",
+    "ground_truth": "No, disclosing compensation data to pressure management is a violation of the company's Zero Tolerance Policy and may result in disciplinary action; individual salary and payroll data are treated as confidential.",
+    "category": "HR"
+  },
+  {
+    "question": "Who has access to my payroll records?",
+    "ground_truth": "Payroll records are accessible only to the employee, their manager (in aggregate/summary form as needed), HR, and Payroll/Finance staff on a need-to-know basis.",
+    "category": "HR"
+  },
+  {
+    "question": "Who should I contact about a discrepancy on my pay stub?",
+    "ground_truth": "Employees should contact the Payroll team through the HR help desk for questions about pay calculation, deductions, direct deposit, tax declarations, or pay stub discrepancies.",
+    "category": "HR"
+  },
+  {
+    "question": "What are the standard working hours at SiliconValleyTech Solutions?",
+    "ground_truth": "Core working hours are 9:00 AM to 6:00 PM, Monday through Friday, in the employee's local time zone, unless otherwise specified in an offer letter or team agreement.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I change my standard working hours if I need a different schedule?",
+    "ground_truth": "Yes, but any change to standard hours, such as a shifted schedule, must be approved in writing by your manager.",
+    "category": "HR"
+  },
+  {
+    "question": "Is attendance at daily stand-up meetings mandatory?",
+    "ground_truth": "Yes, attendance at daily scrum/stand-up meetings is compulsory. If you are unable to attend, you must notify your manager or project lead in advance.",
+    "category": "HR"
+  },
+  {
+    "question": "What status should I set on Slack or MS Teams when I'm actively working?",
+    "ground_truth": "You should set your status to 'Available' when you are actively working.",
+    "category": "HR"
+  },
+  {
+    "question": "What messaging status should I use for a short 10-15 minute break?",
+    "ground_truth": "Use 'Be Right Back' for short breaks of 10-15 minutes.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I need to step away from my desk for 1-2 hours during the workday?",
+    "ground_truth": "Post an update in the 'Office Availability' channel and update your messaging status accordingly.",
+    "category": "HR"
+  },
+  {
+    "question": "Who do I need to notify if I have a medical emergency and can't come to work?",
+    "ground_truth": "Notify your manager as soon as possible via call or message, ideally between 9:30 AM and 10:00 AM or before your scheduled stand-up, whichever comes first, and update the 'Leave Plans' channel and your HR portal record as soon as practical.",
+    "category": "HR"
+  },
+  {
+    "question": "How far in advance do I need to request planned leave, like a vacation?",
+    "ground_truth": "Planned leave must be submitted in the HR system and communicated in the 'Leave Plans' channel at least one week in advance, with manager approval, to allow for workload planning.",
+    "category": "HR"
+  },
+  {
+    "question": "Do I need to set an out-of-office message if I'm taking a multi-day vacation?",
+    "ground_truth": "Yes, for leave of two or more consecutive days, you should set an out-of-office auto-reply on your email.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens if I'm frequently late or miss meetings without notice?",
+    "ground_truth": "Repeated unapproved absences, frequent lateness, or failure to follow reporting procedures may affect your eligibility for remote or hybrid work and may result in disciplinary action.",
+    "category": "HR"
+  },
+  {
+    "question": "Is remote or hybrid work guaranteed for all employees?",
+    "ground_truth": "No, remote and hybrid work arrangements are available to employees whose role and performance support them, subject to manager and HR approval; eligibility is not guaranteed.",
+    "category": "HR"
+  },
+  {
+    "question": "Can my hybrid work arrangement be revoked after it's been approved?",
+    "ground_truth": "Yes, remote/hybrid eligibility may be reviewed or revoked based on performance, attendance, and business needs.",
+    "category": "HR"
+  },
+  {
+    "question": "What do I need to do if I want to work remotely from a different country temporarily?",
+    "ground_truth": "Any exception to standard remote work guidelines, including working from a different city or country, requires written approval from management and should be coordinated with HR in advance for tax, legal, and security considerations.",
+    "category": "HR"
+  },
+  {
+    "question": "How quickly am I expected to respond to work emails?",
+    "ground_truth": "Acknowledge receipt of emails within 1 hour, and provide a full response within 1 business day.",
+    "category": "HR"
+  },
+  {
+    "question": "How fast should I respond to Slack or Teams messages during working hours?",
+    "ground_truth": "You should respond within 10 minutes during working hours.",
+    "category": "HR"
+  },
+  {
+    "question": "Is attending scheduled video calls mandatory?",
+    "ground_truth": "Yes, attendance at scheduled meetings is mandatory unless excused in advance by your manager.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if Slack or Teams is down and I have an urgent work matter?",
+    "ground_truth": "If official communication tools are unavailable, use an alternate channel, such as phone or text, to reach your manager immediately.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I use WhatsApp or my personal email for official work communication?",
+    "ground_truth": "No, work-related communication and document sharing should take place only on approved collaboration tools such as Slack, MS Teams, Google Workspace, or Zoom, not personal messaging apps or personal email.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I use my personal laptop to access company systems while working remotely?",
+    "ground_truth": "No, only company-provided devices may be used for official work; personal devices must not be used to access sensitive company data or systems.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I share my work login credentials with a family member?",
+    "ground_truth": "No, employees must not share passwords or login credentials, or allow unauthorized individuals, including family members, to access company systems or confidential information.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I suspect a security incident while working remotely?",
+    "ground_truth": "Report any suspected security incident to IT immediately.",
+    "category": "HR"
+  },
+  {
+    "question": "How is my performance evaluated while working remotely or in a hybrid setup?",
+    "ground_truth": "Managers set clear deliverables and KPIs for each employee, and performance is assessed through ownership, timeliness, and quality of work; communication responsiveness; meeting attendance and punctuality; initiative and teamwork; plus regular manager check-ins and periodic performance reviews.",
+    "category": "HR"
+  },
+  {
+    "question": "What counts as a violation of the remote work policy?",
+    "ground_truth": "Examples include missing meetings without prior notice, repeated unresponsiveness during working hours, frequent missed deadlines or delays, unauthorized or unreported absences, and misuse of remote work privileges.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens the first time I violate the remote work policy?",
+    "ground_truth": "You will receive a verbal or written warning from your manager, along with documented feedback.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens if I violate the remote work policy a second time?",
+    "ground_truth": "Your remote or hybrid work privileges may be temporarily suspended.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens on a third violation of the remote work policy?",
+    "ground_truth": "Your remote work privileges may be permanently revoked, requiring you to work from the office.",
+    "category": "HR"
+  },
+  {
+    "question": "Will I get a chance to improve before losing my remote work privileges?",
+    "ground_truth": "Yes, you will receive constructive feedback and a reasonable opportunity to improve before privileges are suspended or revoked.",
+    "category": "HR"
+  },
+  {
+    "question": "Does time worked within my normal shift count as overtime?",
+    "ground_truth": "No, overtime only applies to hours worked beyond your regular shift, as defined by your role, and requires prior manager approval.",
+    "category": "HR"
+  },
+  {
+    "question": "How is overtime calculated?",
+    "ground_truth": "Overtime is calculated on an hourly basis and rounded to the nearest half hour.",
+    "category": "HR"
+  },
+  {
+    "question": "Is overtime worked on a public holiday or weekend calculated differently?",
+    "ground_truth": "Yes, overtime worked on weekends or public holidays is calculated separately from regular overtime and also requires prior approval.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens if I falsify an overtime claim?",
+    "ground_truth": "Misuse or falsification of overtime claims will result in disciplinary action.",
+    "category": "HR"
+  },
+  {
+    "question": "How do I request compensatory ('comp') off for extra hours worked?",
+    "ground_truth": "Email your manager, with HR CC'd, describing the extra work performed, within 7 days of doing that work. Once approved by email, you must also submit the request in the company's leave management system, where it must be approved before it is official.",
+    "category": "HR"
+  },
+  {
+    "question": "How long do I have to use my comp off once it's approved?",
+    "ground_truth": "You must use comp off within 30 days of approval; unused comp off lapses and cannot be carried forward or encashed, except by exceptional management approval.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I combine comp off with several other types of leave at the same time?",
+    "ground_truth": "No, comp off cannot be combined with more than two other leave types at once.",
+    "category": "HR"
+  },
+  {
+    "question": "Are managers or leadership-level employees eligible for comp off?",
+    "ground_truth": "Employees in management or leadership roles are generally not eligible for comp off unless specifically approved by the CEO.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I request an exception to a policy in this guide?",
+    "ground_truth": "Yes, but any exception requires written approval from your department head and HR.",
+    "category": "HR"
+  },
+  {
+    "question": "Who should I contact if I have questions about the Attendance & Remote Work Guide?",
+    "ground_truth": "You should contact the Human Resources department.",
+    "category": "HR"
+  },
+  {
+    "question": "Do I need to formally acknowledge that I've read this policy?",
+    "ground_truth": "Yes, employees are required to acknowledge that they have read, understood, and agree to comply with this guide.",
+    "category": "HR"
+  },
+  {
+    "question": "How often do I set OKRs?",
+    "ground_truth": "OKRs are set twice a year, at the start of each half-year cycle (January and July).",
+    "category": "HR"
+  },
+  {
+    "question": "How long after the cycle starts do I need to enter my OKRs into the system?",
+    "ground_truth": "Goals must be entered into the performance system within 2 weeks of the cycle start and approved by your manager.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens during the mid-year check-in?",
+    "ground_truth": "The mid-year check-in, held in June, is a structured but lightweight review where you and your manager document progress against OKRs, discuss blockers, and adjust goals if needed. No formal rating is assigned at this stage.",
+    "category": "HR"
+  },
+  {
+    "question": "When does the annual performance review take place?",
+    "ground_truth": "The annual performance review is conducted every November–December for all employees who have completed at least 90 days of employment by October 1.",
+    "category": "HR"
+  },
+  {
+    "question": "How many peers give feedback as part of my annual review?",
+    "ground_truth": "3–5 peers, selected jointly by you and your manager, provide confidential feedback as part of the annual review.",
+    "category": "HR"
+  },
+  {
+    "question": "How far in advance will I see my written annual review before the discussion?",
+    "ground_truth": "The written review is provided to you at least 24 hours before the meeting where your manager delivers it.",
+    "category": "HR"
+  },
+  {
+    "question": "What is the performance rating scale used at SiliconValleyTech Solutions?",
+    "ground_truth": "A 5-point scale: 5 = Exceptional, 4 = Exceeds Expectations, 3 = Meets Expectations, 2 = Partially Meets Expectations, 1 = Does Not Meet Expectations.",
+    "category": "HR"
+  },
+  {
+    "question": "What rating automatically triggers a Performance Improvement Plan (PIP)?",
+    "ground_truth": "A rating of 1 (Does Not Meet Expectations) or 2 (Partially Meets Expectations) automatically triggers a PIP.",
+    "category": "HR"
+  },
+  {
+    "question": "Does a rating of 4 or 5 guarantee a promotion?",
+    "ground_truth": "No. Ratings of 4 or 5 are considered in promotion and compensation calibration but do not guarantee either.",
+    "category": "HR"
+  },
+  {
+    "question": "How often are managers expected to hold 1:1 meetings with their team?",
+    "ground_truth": "Managers are expected to hold 1:1s at least every two weeks and document key discussion points.",
+    "category": "HR"
+  },
+  {
+    "question": "What is the first step if my manager has a concern about my performance?",
+    "ground_truth": "The first step is informal coaching — a documented conversation where the manager outlines the specific concern, the expected standard, and available support. This is noted in the HRIS but is not a formal disciplinary record.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens if my performance doesn't improve after informal coaching?",
+    "ground_truth": "If performance doesn't improve within 2–4 weeks of informal coaching, or if the issue is more serious, the manager issues a formal verbal warning in a meeting with HR present, documented in writing within 2 business days.",
+    "category": "HR"
+  },
+  {
+    "question": "How long is a standard Performance Improvement Plan (PIP)?",
+    "ground_truth": "A PIP can run 30, 60, or 90 days depending on role complexity and the nature of the performance gap, with a standard default of 60 days.",
+    "category": "HR"
+  },
+  {
+    "question": "Can my PIP be extended if I show some progress but not enough?",
+    "ground_truth": "Yes. In cases of partial, credible progress, a PIP may be extended once, for up to 30 additional days, with HR approval.",
+    "category": "HR"
+  },
+  {
+    "question": "How often will I be checked in on during a PIP?",
+    "ground_truth": "Check-ins during a PIP occur weekly for the duration of the plan.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens if I don't meet my goals by the end of my PIP?",
+    "ground_truth": "If goals are not met by the end of the PIP (including any extension), HR and the manager review the full documentation and may proceed with termination of employment, subject to applicable notice requirements and final sign-off from HR and the relevant department VP.",
+    "category": "HR"
+  },
+  {
+    "question": "Does serious misconduct always go through the full PIP process before termination?",
+    "ground_truth": "No. Gross misconduct, such as violations under the Zero Tolerance Policy or Code of Conduct, is handled separately and may bypass the standard PIP process, up to and including immediate termination.",
+    "category": "HR"
+  },
+  {
+    "question": "Can my manager give me a bonus outside of the normal review cycle?",
+    "ground_truth": "Yes, managers may award spot bonuses of up to $500 per employee per quarter without additional approval, tied to a specific, documented achievement.",
+    "category": "HR"
+  },
+  {
+    "question": "When are promotion decisions made?",
+    "ground_truth": "Promotion cases are submitted by managers in October and reviewed by a cross-functional promotion committee in December, aligned with the annual review cycle.",
+    "category": "HR"
+  },
+  {
+    "question": "When are merit pay increases decided?",
+    "ground_truth": "Merit increases are determined during the January compensation review, based on your annual rating, market benchmarking, and available budget.",
+    "category": "HR"
+  },
+  {
+    "question": "What rating do I need to be eligible for a standard merit increase?",
+    "ground_truth": "A rating of 3 (Meets Expectations) is eligible for standard merit increases; ratings of 4–5 are eligible for above-standard increases, subject to budget.",
+    "category": "HR"
+  },
+  {
+    "question": "Do new employees get a formal performance rating right away?",
+    "ground_truth": "No. New employees are not issued a formal annual rating until they have completed at least 90 days in role. Instead, they receive a 30/60/90-day check-in structure focused on onboarding and ramp-up progress.",
+    "category": "HR"
+  },
+  {
+    "question": "How is my performance evaluated as a remote or hybrid employee?",
+    "ground_truth": "Remote and hybrid employees are held to the same standards as in-office staff: clear KPIs, regular 1:1s, and OKR tracking. Consistent underperformance or unresponsiveness during core hours (10 a.m.–4 p.m. local time) may also trigger a review of your remote-work eligibility.",
+    "category": "HR"
+  },
+  {
+    "question": "If I'm on leave for over a month during a review cycle, will my rating be penalized?",
+    "ground_truth": "No. Employees on approved leave of more than 30 days during a review cycle are evaluated on a prorated basis reflecting time actively worked, and are not penalized for the leave itself.",
+    "category": "HR"
+  },
+  {
+    "question": "What can I do if I disagree with my performance rating?",
+    "ground_truth": "You may request a documented review by HR within 10 business days of receiving your review. HR will review the supporting documentation and may adjust the rating if warranted; this decision is final.",
+    "category": "HR"
+  },
+  {
+    "question": "Who can see my performance review records?",
+    "ground_truth": "Performance documentation is stored in the HRIS and treated as confidential, with access limited to you, your direct manager, HR, and senior leadership on a need-to-know basis (e.g., promotion committees, legal review).",
+    "category": "HR"
+  },
+  {
+    "question": "Who owns and can approve exceptions to the Performance Management Guide?",
+    "ground_truth": "The guide is owned by the VP of People/HR. Exceptions require joint approval from the HR Head and the relevant department head.",
+    "category": "HR"
+  },
+  {
+    "question": "Who selects the peer reviewers for my annual review?",
+    "ground_truth": "Peer reviewers are selected jointly by you and your manager.",
+    "category": "HR"
+  },
+  {
+    "question": "Can the company change this Performance Management Guide without notice?",
+    "ground_truth": "Management reserves the right to amend or withdraw the policy at any time based on business needs; material changes will be communicated to all employees through official company channels.",
+    "category": "HR"
+  },
+  {
+    "question": "Who does the Code of Conduct apply to?",
+    "ground_truth": "The Code applies to all full-time and part-time employees, contractors, interns, and business partners while conducting company business, using company systems, or representing the company in any capacity, including while working remotely.",
+    "category": "HR"
+  },
+  {
+    "question": "What are the company's core values?",
+    "ground_truth": "The company's core values are integrity, respect, accountability, and excellence.",
+    "category": "HR"
+  },
+  {
+    "question": "Is discrimination based on sexual orientation prohibited?",
+    "ground_truth": "Yes. The Code prohibits discrimination or harassment based on race, color, religion, sex, gender identity or expression, sexual orientation, national origin, age, disability, veteran status, or any other legally protected characteristic.",
+    "category": "HR"
+  },
+  {
+    "question": "Where do I report a complaint about sexual harassment?",
+    "ground_truth": "Complaints of discrimination or harassment can be submitted to HR at hr@siliconvalleytech.com or through the confidential Internal Complaints Committee (ICC) at conduct@siliconvalleytech.com.",
+    "category": "HR"
+  },
+  {
+    "question": "Is anti-harassment training mandatory?",
+    "ground_truth": "Yes, all employees must complete annual anti-harassment and inclusion training.",
+    "category": "HR"
+  },
+  {
+    "question": "Will I face retaliation if I report harassment in good faith?",
+    "ground_truth": "No. Retaliation against anyone who reports a concern in good faith is strictly prohibited under the Code of Conduct.",
+    "category": "HR"
+  },
+  {
+    "question": "What behaviors fall under the Zero Tolerance Policy?",
+    "ground_truth": "Zero Tolerance behaviors include physical violence or threats, sexual harassment, bribery or accepting unethical incentives, sharing confidential salary/performance/strategic data to pressure others, reporting to work under the influence of alcohol or drugs, retaliating against someone who reported a concern, deliberate repeated refusal to cooperate with reasonable business requirements, and falsifying company records or expense reports.",
+    "category": "HR"
+  },
+  {
+    "question": "Who reviews Zero Tolerance Policy violations?",
+    "ground_truth": "Zero Tolerance Policy violations are reviewed by a Zero Tolerance Review Panel composed of HR representatives and a member of executive leadership.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I be fired immediately for a serious Zero Tolerance violation, without prior warning?",
+    "ground_truth": "Yes. The company is not required to progress through disciplinary steps sequentially; serious violations such as those listed under the Zero Tolerance Policy may result in immediate termination.",
+    "category": "HR"
+  },
+  {
+    "question": "Am I allowed to share confidential customer data with a friend who promises to keep it secret?",
+    "ground_truth": "No. Confidential information, including client data, may not be shared, copied, or distributed inside or outside the company without proper authorization, regardless of any promise of secrecy.",
+    "category": "HR"
+  },
+  {
+    "question": "Do my confidentiality obligations end when I leave the company?",
+    "ground_truth": "No. The Code states that confidentiality obligations continue after an employee's departure from the company.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I'm not sure whether a piece of information counts as confidential?",
+    "ground_truth": "If you are unsure whether information is confidential, you should treat it as confidential and check with your manager or the Legal/Compliance team before sharing it.",
+    "category": "HR"
+  },
+  {
+    "question": "Do I need to disclose it if my spouse works at a vendor company we do business with?",
+    "ground_truth": "Yes. Employees must disclose any outside employment, board membership, financial interest, or personal relationship that could create a real or perceived conflict of interest to their manager or HR.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I accept an expensive gift from a client without telling anyone?",
+    "ground_truth": "No. Gifts, entertainment, or hospitality from vendors, clients, or partners beyond nominal value must be disclosed and may require approval.",
+    "category": "HR"
+  },
+  {
+    "question": "If I'm involved in hiring and a close friend applies for the role, what should I do?",
+    "ground_truth": "You must recuse yourself from the hiring decision, since employees involved in hiring, promotion, or vendor-selection decisions must step back where a close personal relationship exists with a candidate or vendor.",
+    "category": "HR"
+  },
+  {
+    "question": "Does the Code of Conduct require compliance with data privacy laws?",
+    "ground_truth": "Yes. Employees are expected to comply with applicable laws including data privacy law, employment law, securities law where applicable (including restrictions on insider trading), and intellectual property law.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I install any software I want on my company laptop?",
+    "ground_truth": "No. Employees may not install unauthorized software, bypass security controls, or share access credentials on company systems.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I post confidential company information on my personal social media?",
+    "ground_truth": "No. When posting on personal social media, employees must not disclose confidential company or customer information and should clarify that personal views are their own, not the company's.",
+    "category": "HR"
+  },
+  {
+    "question": "Is personal use of company equipment allowed?",
+    "ground_truth": "Incidental personal use of company systems and equipment should be limited and must never compromise security.",
+    "category": "HR"
+  },
+  {
+    "question": "Are illegal drugs allowed on company premises?",
+    "ground_truth": "No. The company maintains a drug-free and safe workplace, and possession, use, or distribution of illegal drugs or controlled substances on company premises or at company events is prohibited.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I bring prescription medication to work?",
+    "ground_truth": "Yes, legally prescribed medication may be used as directed by a physician; however, misuse or unauthorized distribution of prescription medication is prohibited.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I witness a violation of the Code of Conduct?",
+    "ground_truth": "You should report it promptly, even without proof — a good-faith suspicion is enough. You can report to your direct supervisor, HR at hr@siliconvalleytech.com, the confidential ethics/whistleblower line at conduct@siliconvalleytech.com, or directly to a senior HR leader or executive.",
+    "category": "HR"
+  },
+  {
+    "question": "How quickly will my report of a Code of Conduct violation be acknowledged?",
+    "ground_truth": "Reports are acknowledged within 3 business days of submission.",
+    "category": "HR"
+  },
+  {
+    "question": "How long does an investigation into a Code violation typically take?",
+    "ground_truth": "Investigations are targeted for completion within 30 days, with extensions communicated for complex cases.",
+    "category": "HR"
+  },
+  {
+    "question": "Who reviews whistleblower reports for validity?",
+    "ground_truth": "Whistleblower reports are reviewed by the Whistleblower/Compliance Review Panel, made up of HR representatives and executive leadership, who conduct an initial assessment of validity.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens to someone who retaliates against a person who reported a concern?",
+    "ground_truth": "Anyone found to have retaliated against a reporter will face disciplinary action, up to and including termination.",
+    "category": "HR"
+  },
+  {
+    "question": "What disciplinary actions can the company take for a Code of Conduct violation?",
+    "ground_truth": "Possible disciplinary actions include a verbal or written warning, mandatory additional training, suspension with or without pay, demotion or reassignment, termination of employment with or without notice for serious violations, and referral to law enforcement or civil legal action for illegal conduct.",
+    "category": "HR"
+  },
+  {
+    "question": "How often is the Code of Conduct reviewed?",
+    "ground_truth": "The Code of Conduct is reviewed annually and updated as needed to reflect changes in law, business practices, or company values.",
+    "category": "HR"
+  },
+  {
+    "question": "Do I need to formally acknowledge the Code of Conduct?",
+    "ground_truth": "Yes. All employees are required to acknowledge that they have read, understood, and agree to comply with the Code, both upon hire and after any material update.",
+    "category": "HR"
+  },
+  {
+    "question": "Who should I contact if I have a question about a policy in the Code of Conduct?",
+    "ground_truth": "You can contact the HR Department at hr@siliconvalleytech.com or the Compliance/Ethics Line at conduct@siliconvalleytech.com.",
+    "category": "HR"
+  },
+  {
+    "question": "What types of employee separations does the offboarding process cover?",
+    "ground_truth": "The offboarding process covers five types of separation: resignation, retirement, involuntary termination, layoff/reduction in force, and end of contract for fixed-term or contractor engagements.",
+    "category": "HR"
+  },
+  {
+    "question": "How do I submit my resignation?",
+    "ground_truth": "You must submit written notice of your resignation to your manager and HR via the HR portal or by email.",
+    "category": "HR"
+  },
+  {
+    "question": "How quickly will HR acknowledge my resignation?",
+    "ground_truth": "HR will confirm receipt of your resignation and issue an acknowledgment of your last working day within one business day.",
+    "category": "HR"
+  },
+  {
+    "question": "When does HR open the Offboarding Checklist?",
+    "ground_truth": "HR opens the official Offboarding Checklist in the HR system on the day notice is given (for resignations) or the day the separation decision is finalized (for involuntary separations), and assigns tasks to the manager, IT, Finance, and the departing employee.",
+    "category": "HR"
+  },
+  {
+    "question": "Who decides my last working day if I am being terminated involuntarily?",
+    "ground_truth": "For involuntary terminations, HR and your manager jointly determine the separation date, and HR prepares the termination documentation in advance of notifying you.",
+    "category": "HR"
+  },
+  {
+    "question": "What is my manager required to do when I resign?",
+    "ground_truth": "Your manager must notify HR if not already informed, plan for knowledge transfer of your ongoing work, schedule a knowledge-transfer session, communicate your departure to the team in coordination with HR, and confirm the return of any team-managed physical assets.",
+    "category": "HR"
+  },
+  {
+    "question": "Will I need to complete a knowledge-transfer session before I leave?",
+    "ground_truth": "Yes. Your manager is responsible for scheduling a knowledge-transfer session with you and your successor or team, which should be completed before your last working day wherever possible.",
+    "category": "HR"
+  },
+  {
+    "question": "What are my responsibilities as a departing employee?",
+    "ground_truth": "You are expected to complete outstanding work and document its status, return all company-provided equipment and assets, settle any outstanding expense reports or advances, participate in the exit interview, and continue to uphold confidentiality obligations that survive the end of employment.",
+    "category": "HR"
+  },
+  {
+    "question": "When will my access to company email and systems be disabled?",
+    "ground_truth": "Your access to company email, internal systems, and applications will be disabled effective 11:59 PM on your last working day, unless HR specifies an earlier time due to the nature of the separation.",
+    "category": "HR"
+  },
+  {
+    "question": "What does IT do with my laptop once I return it?",
+    "ground_truth": "IT retrieves your company-issued devices, such as your laptop, mobile phone, and external drives, and wipes them once they are returned.",
+    "category": "HR"
+  },
+  {
+    "question": "Can my IT access be revoked before my termination is announced to me?",
+    "ground_truth": "Yes. For involuntary terminations, IT access may be revoked prior to or at the time of the separation meeting, at HR's discretion, to protect company systems and data.",
+    "category": "HR"
+  },
+  {
+    "question": "What company assets do I need to return before I leave?",
+    "ground_truth": "You must return all company-provided equipment and assets, including your laptop, mobile device, access card, ID badge, company credit card, and any other company property, in good condition by your last working day or the timeframe specified in the exit process, whichever is earlier.",
+    "category": "HR"
+  },
+  {
+    "question": "What happens if I don't return my company laptop after I leave?",
+    "ground_truth": "If you fail to return company assets, the value of the unreturned items may be deducted from your final settlement, and the company reserves the right to pursue legal action to recover its property.",
+    "category": "HR"
+  },
+  {
+    "question": "What should I do if I accidentally damage my company laptop before returning it?",
+    "ground_truth": "You should promptly inform HR or IT. The company will assess the damage and determine whether repair or replacement costs should be deducted from your final settlement.",
+    "category": "HR"
+  },
+  {
+    "question": "Do I need to sign anything when I return my company assets?",
+    "ground_truth": "Yes, a signed Asset Return Confirmation form must be completed by you and countersigned by IT/Admin before your final settlement is processed.",
+    "category": "HR"
+  },
+  {
+    "question": "Is the exit interview mandatory?",
+    "ground_truth": "No, participation in the exit interview is strongly encouraged but not mandatory.",
+    "category": "HR"
+  },
+  {
+    "question": "When is my exit interview scheduled?",
+    "ground_truth": "HR generally schedules the exit interview during the final week of your employment.",
+    "category": "HR"
+  },
+  {
+    "question": "Will the feedback I give in my exit interview be kept confidential?",
+    "ground_truth": "Yes, feedback shared in the exit interview is treated confidentially and used in aggregate for organizational improvement, except where it involves matters requiring further HR investigation, such as policy violations.",
+    "category": "HR"
+  },
+  {
+    "question": "Do my confidentiality obligations end once I stop working at the company?",
+    "ground_truth": "No, confidentiality obligations regarding company information, client data, and proprietary materials continue after your employment ends.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I share confidential client data with someone outside the company after I resign?",
+    "ground_truth": "No. As a departing employee, you may not share, copy, retain, or distribute confidential documents or data without authorization, discuss sensitive company matters with outside parties, or use company information for personal gain or the benefit of a third party, even after you leave.",
+    "category": "HR"
+  },
+  {
+    "question": "How can I get a copy of my signed NDA or confidentiality agreement?",
+    "ground_truth": "You should review any signed confidentiality, non-disclosure, or non-solicitation agreements as part of the offboarding process; HR will provide a copy upon request.",
+    "category": "HR"
+  },
+  {
+    "question": "When will I receive my final settlement?",
+    "ground_truth": "Your final settlement is processed after all offboarding steps are complete, including asset return, IT clearance, and Finance clearance. HR will communicate the expected settlement timeline to you in writing as part of the offboarding checklist.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I carry forward or encash my unused compensatory off when I leave the company?",
+    "ground_truth": "No. Compensatory off balances are not eligible for encashment and will lapse as of your last working day if unused; they cannot be converted into pay.",
+    "category": "HR"
+  },
+  {
+    "question": "Will any outstanding loans or advances be deducted from my final settlement?",
+    "ground_truth": "Yes, any outstanding advances, loans, or unreturned asset values owed to the company will be deducted from your final settlement amount.",
+    "category": "HR"
+  },
+  {
+    "question": "When do my company benefits, like health insurance, end?",
+    "ground_truth": "Your enrollment in company-sponsored benefits, such as health insurance and retirement contributions, ends as of your last working day, unless otherwise required by applicable law or the specific benefits plan.",
+    "category": "HR"
+  },
+  {
+    "question": "Will I receive a relieving letter and experience certificate when I leave?",
+    "ground_truth": "Yes, HR will provide you with the required separation paperwork, which includes your final payslip, relieving letter, and experience certificate, along with information on continuation options for benefits where applicable.",
+    "category": "HR"
+  },
+  {
+    "question": "Can I personally tell clients that I'm leaving the company?",
+    "ground_truth": "No, you should not independently announce your departure to clients, vendors, or external stakeholders without coordinating with your manager and HR, to ensure continuity of communication.",
+    "category": "HR"
+  },
+  {
+    "question": "If I'm terminated for a policy violation, does the offboarding process change?",
+    "ground_truth": "The standard offboarding process still applies, but IT access revocation and asset recovery may be expedited at HR's discretion, and the matter is handled confidentially with access limited to authorized personnel.",
+    "category": "HR"
+  },
+  {
+    "question": "How often is the Offboarding Guide reviewed?",
+    "ground_truth": "The Offboarding Guide is reviewed annually, or as needed, to ensure alignment with current legal requirements and business objectives.",
+    "category": "HR"
+  },
+  {
+    "question": "Who can approve an exception to the offboarding policy?",
+    "ground_truth": "Any exception to the Offboarding Guide must be approved by both the HR Head and the relevant department head.",
+    "category": "HR"
+  },
+  {
+    "question": "Where do I go to request access to a new software tool like Asana or JIRA?",
+    "ground_truth": "Go to the IT Service Portal at itsupport.siliconvalleytech.co and select New Request > Software Access, then choose the application from the dropdown list.",
+    "category": "IT"
+  },
+  {
+    "question": "What if the software I need isn't listed in the dropdown menu?",
+    "ground_truth": "Choose 'Other' in the dropdown and enter the exact name and vendor of the application.",
+    "category": "IT"
+  },
+  {
+    "question": "Do I need my manager's approval to get software access?",
+    "ground_truth": "Yes. You must enter your manager's email address for approval, and requests without manager approval will not be processed.",
+    "category": "IT"
+  },
+  {
+    "question": "How long does it usually take to get a software access request approved?",
+    "ground_truth": "The typical turnaround is 1–2 business days after manager approval.",
+    "category": "IT"
+  },
+  {
+    "question": "How can I check the status of my software access request?",
+    "ground_truth": "Log into the IT Service Portal and view 'My Requests' to see real-time status.",
+    "category": "IT"
+  },
+  {
+    "question": "My software access request has been pending for 4 business days with no update. What should I do?",
+    "ground_truth": "Since the request has exceeded the 3 business day threshold, reply to the confirmation email with 'URGENT' in the subject line, or contact your IT Business Partner directly to escalate.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I create a new shared Google Calendar for my team?",
+    "ground_truth": "In Google Calendar, click the + next to 'Other calendars,' select 'Create new calendar,' name it clearly, and click 'Create calendar.'",
+    "category": "IT"
+  },
+  {
+    "question": "What permission levels can I assign when sharing a Google Calendar with teammates?",
+    "ground_truth": "You can assign 'See only free/busy,' 'See all event details,' 'Make changes to events,' or 'Manage sharing' (reserved for calendar owners/admins).",
+    "category": "IT"
+  },
+  {
+    "question": "I want to let a co-organizer edit events on our team calendar but not manage sharing settings. Which permission level should I use?",
+    "ground_truth": "Assign the 'Make changes to events' permission level, which allows editing events without granting full sharing/admin control, which is reserved for the 'Manage sharing' level.",
+    "category": "IT"
+  },
+  {
+    "question": "An application keeps crashing on my laptop. What's the first thing I should try?",
+    "ground_truth": "First, fully close the application (confirming it isn't still running in Task Manager or Activity Monitor) and reopen it.",
+    "category": "IT"
+  },
+  {
+    "question": "I've restarted the crashing app and my computer, and updated the software, but it's still crashing. What should I do next?",
+    "ground_truth": "Check for conflicting software installed around the time the crashes started, clear the application's cache folder, and if it still persists, collect crash logs from Event Viewer (Windows) or Console (Mac) and submit a ticket with the logs attached.",
+    "category": "IT"
+  },
+  {
+    "question": "Where is the application cache folder located on Windows?",
+    "ground_truth": "On Windows, the application cache is typically located at %appdata%\\[AppName]\\Cache.",
+    "category": "IT"
+  },
+  {
+    "question": "Which browsers are officially supported for internal web applications?",
+    "ground_truth": "Chrome (latest), Edge (latest), and Firefox (latest) are supported. Internet Explorer and Safari are not officially supported for internal tools.",
+    "category": "IT"
+  },
+  {
+    "question": "An internal web app won't load correctly in my browser. What should I check first?",
+    "ground_truth": "First confirm you're using a supported browser (Chrome, Edge, or Firefox), then clear your browser cache and cookies before trying other troubleshooting steps.",
+    "category": "IT"
+  },
+  {
+    "question": "I cleared my cache and the internal app still won't load properly. What else can I try before submitting a ticket?",
+    "ground_truth": "Disable browser extensions one at a time to check for conflicts (especially ad or script blockers), try an incognito/private window, and confirm you're connected to the company VPN if the app is hosted internally.",
+    "category": "IT"
+  },
+  {
+    "question": "My email client won't sync with the server. What's the first step I should take?",
+    "ground_truth": "Confirm your internet connection is stable by loading a webpage in your browser, then check the account status in your email client to ensure it shows as 'Connected.'",
+    "category": "IT"
+  },
+  {
+    "question": "Can I try to fix a corrupted email profile myself by editing the local profile files?",
+    "ground_truth": "No. If sync issues suggest a corrupted local profile, you should not attempt manual profile file edits or data recovery yourself, as this requires IT assistance to avoid data loss.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I remove and re-add my email account in Outlook to fix a sync issue?",
+    "ground_truth": "Go to File > Account Settings > Account Settings, select the account, click Remove, then re-add it using your company email and SSO login.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I update my job title and photo on the company intranet profile?",
+    "ground_truth": "Log into the intranet with your company SSO credentials, click your name or avatar, select 'My Profile,' click 'Edit Profile,' update the fields, and click 'Save Changes.'",
+    "category": "IT"
+  },
+  {
+    "question": "How long does it take for intranet profile changes to appear after saving?",
+    "ground_truth": "Updates typically appear across the intranet within 15 minutes.",
+    "category": "IT"
+  },
+  {
+    "question": "My software license won't activate. What should I check before contacting IT?",
+    "ground_truth": "Confirm you're connected to the company network or VPN, fully close and reopen the application, check the license expiration date in the app's About/License menu, and restart your machine to clear cached license tokens.",
+    "category": "IT"
+  },
+  {
+    "question": "What information should I include when submitting a ticket for a license activation failure?",
+    "ground_truth": "Include the application name and version, the exact error message, and your device asset tag, which can be found on the sticker on your laptop or via Settings > About.",
+    "category": "IT"
+  },
+  {
+    "question": "Should I try all the self-service troubleshooting steps first if I suspect a security incident?",
+    "ground_truth": "No. You should submit a ticket immediately without attempting the self-service steps if you suspect a security incident, such as unexpected account activity, phishing, or malware.",
+    "category": "IT"
+  },
+  {
+    "question": "If a software issue is affecting my entire team, should I still go through the standard self-service troubleshooting steps first?",
+    "ground_truth": "No. Issues affecting multiple users across a team or floor should be escalated directly to IT via a ticket, skipping the standard self-service troubleshooting steps.",
+    "category": "IT"
+  },
+  {
+    "question": "What priority level should I select when submitting a ticket that is blocking multiple people from working?",
+    "ground_truth": "You should select 'Urgent,' which is defined as an issue blocking multiple people or a critical business process.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I change my password if I already know my current one?",
+    "ground_truth": "Go to myaccount.siliconvalleytech.co, log in with your current credentials, select Security > Change Password, enter your current password, then your new password twice to confirm, and click Save.",
+    "category": "IT"
+  },
+  {
+    "question": "What are the password complexity requirements?",
+    "ground_truth": "Passwords must be at least 12 characters and include one uppercase letter, one number, and one symbol.",
+    "category": "IT"
+  },
+  {
+    "question": "What happens after I change my password?",
+    "ground_truth": "You'll be logged out of all devices and must sign back in with the new password.",
+    "category": "IT"
+  },
+  {
+    "question": "I'm locked out and forgot my password. What do I do?",
+    "ground_truth": "Go to myaccount.siliconvalleytech.co/reset from your phone or another computer (not the locked device), enter your company email, choose a verification method (SMS, backup email, or MFA authenticator app), enter the code sent within 10 minutes, and set a new password.",
+    "category": "IT"
+  },
+  {
+    "question": "How long do password reset verification codes stay valid?",
+    "ground_truth": "Verification codes expire after 10 minutes.",
+    "category": "IT"
+  },
+  {
+    "question": "I reset my password but my Outlook and VPN client still won't connect. Why?",
+    "ground_truth": "Devices using cached credentials, such as Outlook or the VPN client, don't automatically update after a password reset — you need to re-enter the new password in those applications separately.",
+    "category": "IT"
+  },
+  {
+    "question": "None of my password reset verification methods are working. What should I do?",
+    "ground_truth": "Submit a ticket labeled 'Password Reset – Verification Failed.' You will need to verify your identity via video call with IT Support or in person with photo ID, since self-service resets cannot be manually overridden without identity verification.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I set up MFA for the first time?",
+    "ground_truth": "Log into myaccount.siliconvalleytech.co, go to Security > Multi-Factor Authentication, click Add Authentication Method, choose Authenticator App or SMS, complete the confirmation step, save your backup codes, and click Finish Setup.",
+    "category": "IT"
+  },
+  {
+    "question": "Which MFA method is recommended?",
+    "ground_truth": "An authenticator app (such as Google Authenticator, Microsoft Authenticator, or Duo Mobile) is the recommended MFA method.",
+    "category": "IT"
+  },
+  {
+    "question": "Why should I save my MFA backup codes?",
+    "ground_truth": "Backup codes are shown only once during setup and are needed to regain access to your account if you lose access to your primary MFA device.",
+    "category": "IT"
+  },
+  {
+    "question": "Can I set up more than one MFA method on my account?",
+    "ground_truth": "Yes. You can add a second device or backup method by going to Security > Multi-Factor Authentication > Manage Methods and clicking Add Another Method. Having at least two MFA methods is strongly recommended to avoid lockouts.",
+    "category": "IT"
+  },
+  {
+    "question": "I lost my phone with my authenticator app on it. How do I regain access to my account?",
+    "ground_truth": "Use a saved backup code to log in at myaccount.siliconvalleytech.co, then go to Security > Multi-Factor Authentication, remove the old device, and add your new device following the setup steps.",
+    "category": "IT"
+  },
+  {
+    "question": "I lost my MFA device and don't have any backup codes saved. What are my options?",
+    "ground_truth": "Submit a ticket labeled 'MFA Reset – Lost Device.' Identity verification is required before MFA can be reset on your account.",
+    "category": "IT"
+  },
+  {
+    "question": "My MFA codes keep getting rejected as invalid even though I'm entering them correctly. What's likely wrong?",
+    "ground_truth": "This is often caused by your phone or authenticator device's clock being out of sync, since MFA codes are time-based. Confirm the device's date and time are set to automatic/network time.",
+    "category": "IT"
+  },
+  {
+    "question": "My MFA authentication is failing across VPN, email, and internal apps at the same time. What should I do?",
+    "ground_truth": "This may indicate a credential sync issue. Submit a ticket labeled 'MFA Sync Issue' and list every platform affected.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I request access to a shared drive or department folder?",
+    "ground_truth": "Go to the IT Service Portal, select New Request > Data/Folder Access, enter the exact folder path or drive name, select an access level (Read Only, Read/Write, or Full Control), enter the folder owner or department manager's email for approval, and submit.",
+    "category": "IT"
+  },
+  {
+    "question": "How long does a shared drive access request usually take to be approved?",
+    "ground_truth": "The typical turnaround is 1–2 business days after approval.",
+    "category": "IT"
+  },
+  {
+    "question": "I don't know the exact path of the folder I need access to. What should I do?",
+    "ground_truth": "Ask a current member of that team for the exact folder path, or include the folder owner's name in your access request instead.",
+    "category": "IT"
+  },
+  {
+    "question": "I used to have access to a shared drive but now I'm getting permission errors. What should I check first?",
+    "ground_truth": "First confirm you're logged in with your correct company account rather than a personal or cached account, and try accessing the drive from a different device or browser session to rule out local caching issues.",
+    "category": "IT"
+  },
+  {
+    "question": "Can I manually fix folder permission errors myself if I know what the issue is?",
+    "ground_truth": "No. You should not attempt manual permission changes yourself — folder permissions are managed centrally and require an audit trail for compliance. Submit a ticket instead.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I request access to a business platform like Salesforce?",
+    "ground_truth": "Submit a request via the IT Service Portal under New Request > Software Access, including the specific module or record type needed (e.g., 'Salesforce – Sales Pipeline Dashboard, Read Only'). Manager approval is required.",
+    "category": "IT"
+  },
+  {
+    "question": "As a manager, how do I request account access for a new employee joining my team?",
+    "ground_truth": "Go to the IT Service Portal, select New Request > Account Access on Behalf of Another User, enter the employee's full name and company email, list each specific tool/system needed, enter the approving manager's email, and submit.",
+    "category": "IT"
+  },
+  {
+    "question": "I'm requesting access for a colleague, but I'm not their direct manager. What should I do?",
+    "ground_truth": "Add the employee's actual manager's email in the 'CC for approval' field of the access request to confirm authorization, since approval must come from their direct manager.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I check which tools and folders I currently have access to?",
+    "ground_truth": "Log into myaccount.siliconvalleytech.co and go to My Access to review the list of tools and folders you currently have access to.",
+    "category": "IT"
+  },
+  {
+    "question": "I no longer need access to a tool after my project ended. Should I just ignore it?",
+    "ground_truth": "No. You should go to My Access in myaccount.siliconvalleytech.co and click Request Removal next to that item so the license and permissions can be reallocated.",
+    "category": "IT"
+  },
+  {
+    "question": "I noticed login activity on my account that I don't recognize. What should I do?",
+    "ground_truth": "This should be escalated directly to IT by submitting a ticket immediately, without attempting self-service steps, since it may indicate unrecognized account activity or a security incident.",
+    "category": "IT"
+  },
+  {
+    "question": "I received a suspicious email asking me to reset my password or confirm an MFA prompt. What should I do?",
+    "ground_truth": "Do not click any links in the email. This may be a phishing attempt and should be reported through the proper reporting process rather than acted upon directly.",
+    "category": "IT"
+  },
+  {
+    "question": "What priority level should I choose when submitting a ticket for a suspected security incident?",
+    "ground_truth": "You should select 'Urgent,' which covers suspected security incidents or issues blocking multiple people or critical business processes.",
+    "category": "IT"
+  },
+  {
+    "question": "What information should I include when submitting an account-related IT ticket?",
+    "ground_truth": "Include a clear, specific subject line, the steps you've already tried (referencing the relevant section of the guide), screenshots or error messages if available, and your device name/asset tag, then select 'Account' as the category.",
+    "category": "IT"
+  },
+  {
+    "question": "Can access requests for sensitive data like finance or HR records skip the standard review process?",
+    "ground_truth": "No. Access requests involving sensitive or regulated data, such as finance, legal, HR, or customer records, should be escalated directly to IT rather than handled through routine self-service steps, due to their sensitivity.",
+    "category": "IT"
+  },
+{
+    "question": "What VPN client does the company use?",
+    "ground_truth": "SiliconValleyTech uses GlobalProtect (Palo Alto Networks) as the standard corporate VPN client for all employees.",
+    "category": "IT"
+  },
+  {
+    "question": "What is the VPN portal address?",
+    "ground_truth": "The VPN portal address is vpn.siliconvalleytech.co.",
+    "category": "IT"
+  },
+  {
+    "question": "Which operating systems are supported for the VPN client?",
+    "ground_truth": "The VPN client supports Windows 10/11, macOS 12 (Monterey) and later, and Ubuntu 20.04/22.04 LTS.",
+    "category": "IT"
+  },
+  {
+    "question": "Can I use a personal VPN app instead of the company-provided client?",
+    "ground_truth": "No. Personal VPN apps, third-party VPN browser extensions, and unmanaged/personal devices are not supported. Only company-issued or company-enrolled devices may connect to the corporate VPN.",
+    "category": "IT"
+  },
+  {
+    "question": "How does VPN login authentication work?",
+    "ground_truth": "VPN login uses your company SSO credentials plus MFA, and MFA is required on every connection.",
+    "category": "IT"
+  },
+  {
+    "question": "What do I need to check before installing the VPN client?",
+    "ground_truth": "Before installing, confirm your device is enrolled in company device management (MDM), confirm MFA is set up on your account, and ensure you have local administrator rights or request installation assistance from IT.",
+    "category": "IT"
+  },
+  {
+    "question": "What happens if I try to log into the VPN portal on a device that isn't enrolled in MDM?",
+    "ground_truth": "Unenrolled devices will be blocked at the VPN portal login screen.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I install the VPN client on Windows?",
+    "ground_truth": "Go to vpn.siliconvalleytech.co, log in and complete MFA, download the Windows 64-bit GlobalProtect Agent, run GlobalProtect64.msi with default settings, then launch GlobalProtect from the Start menu and connect to the portal address.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I know my VPN connection is successful on Windows?",
+    "ground_truth": "The GlobalProtect icon in the system tray will show a green checkmark, and the app will display 'Connected.'",
+    "category": "IT"
+  },
+  {
+    "question": "How do I install the VPN client on a Mac?",
+    "ground_truth": "Go to vpn.siliconvalleytech.co, log in and complete MFA, download the macOS GlobalProtect Agent, open the .pkg file and follow the installer prompts, then open GlobalProtect from Launchpad or Applications and connect to the portal address.",
+    "category": "IT"
+  },
+  {
+    "question": "macOS is blocking the GlobalProtect installer. What should I do?",
+    "ground_truth": "Go to System Settings > Privacy & Security, scroll to the security notice near the bottom, click Allow Anyway, and then re-run the installer.",
+    "category": "IT"
+  },
+  {
+    "question": "During Mac installation, I'm being asked to approve system permission prompts for VPN configuration and network extensions. Should I allow these?",
+    "ground_truth": "Yes. These permissions must be approved for the client to establish a VPN tunnel.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I install the VPN client on Ubuntu Linux?",
+    "ground_truth": "Download the GlobalProtect Linux .deb package from vpn.siliconvalleytech.co, install it in a terminal using 'sudo dpkg -i GlobalProtect_deb-*.deb' followed by 'sudo apt-get install -f', then launch the client with 'globalprotect launch-ui' and connect to the portal address.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I verify my Linux VPN connection is active from the command line?",
+    "ground_truth": "Run 'globalprotect show --status' in the terminal, which should return 'Status: Connected'.",
+    "category": "IT"
+  },
+  {
+    "question": "Is Linux VPN access available to all employees by default?",
+    "ground_truth": "No. Linux support is available for engineering and IT staff on approved distributions. If your role requires Linux VPN access and it isn't already provisioned, you need to submit a ticket requesting Linux client approval.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I connect to the VPN once the client is installed?",
+    "ground_truth": "Open GlobalProtect, ensure the portal field shows vpn.siliconvalleytech.co, click Connect, and complete the MFA prompt when it appears.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I disconnect from the VPN?",
+    "ground_truth": "Click the GlobalProtect icon in your system tray or menu bar and select Disconnect.",
+    "category": "IT"
+  },
+  {
+    "question": "Can I make the VPN connect automatically when my computer starts?",
+    "ground_truth": "Yes. In GlobalProtect Settings, toggle 'Connect on Login' to have the VPN attempt connection automatically when your device starts.",
+    "category": "IT"
+  },
+  {
+    "question": "I'm getting an 'Unable to connect to the GlobalProtect service' error. What should I try?",
+    "ground_truth": "Confirm you have an active internet connection, restart the GlobalProtect service (via Services on Windows or by quitting and relaunching the app on Mac), and restart your machine if the issue persists.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I restart the GlobalProtect service on Windows?",
+    "ground_truth": "Open Services (services.msc), find GlobalProtect, right-click it, and select Restart.",
+    "category": "IT"
+  },
+  {
+    "question": "I'm seeing a 'Certificate is invalid or expired' error when connecting to VPN. What's the likely cause?",
+    "ground_truth": "This is often caused by the device's system date and time not being set to automatic/network time, since certificate validation fails if the clock has drifted.",
+    "category": "IT"
+  },
+  {
+    "question": "I checked my clock and it's correct, but I'm still getting a certificate error. What should I try next?",
+    "ground_truth": "Sign out of GlobalProtect completely and sign back in to force a fresh certificate handshake. If the error persists, submit a ticket labeled 'VPN Certificate Issue' since your device certificate may need to be reissued.",
+    "category": "IT"
+  },
+  {
+    "question": "My VPN shows as connected, but I can't reach internal drives or intranet sites. What should I check first?",
+    "ground_truth": "Confirm the connection status shows 'Connected' and not 'Connecting' or 'Connected — Limited,' then disconnect and reconnect fully rather than assuming a stale connection will refresh.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I flush my DNS cache on Windows if internal sites won't load over VPN?",
+    "ground_truth": "Open Command Prompt as Administrator and run 'ipconfig /flushdns'.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I flush my DNS cache on a Mac?",
+    "ground_truth": "In Terminal, run 'sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder'.",
+    "category": "IT"
+  },
+  {
+    "question": "I'm connected to VPN but can't reach a public website like a news site. Is that a VPN problem?",
+    "ground_truth": "No. You should confirm you're trying to reach an internal-only resource, since VPN does not affect access to public sites.",
+    "category": "IT"
+  },
+  {
+    "question": "My VPN connection keeps dropping intermittently. What's the first thing I should try?",
+    "ground_truth": "Switch from Wi-Fi to a wired connection if possible, to rule out unstable Wi-Fi as the cause.",
+    "category": "IT"
+  },
+  {
+    "question": "I don't have a wired connection available and my VPN keeps dropping on Wi-Fi. What else can I try?",
+    "ground_truth": "Move closer to your router or switch to a 5GHz network if available, and disable any personal VPN, proxy, or firewall software running alongside GlobalProtect, since conflicting network tools are a common cause of drops.",
+    "category": "IT"
+  },
+  {
+    "question": "My VPN keeps dropping even on a stable wired connection with no conflicting software. What should I do?",
+    "ground_truth": "Submit a ticket labeled 'VPN Intermittent Disconnects' and include the approximate times of the drops and your general location, such as home, coffee shop, or hotel.",
+    "category": "IT"
+  },
+  {
+    "question": "I'm not receiving the MFA prompt when logging into VPN. What should I check?",
+    "ground_truth": "Confirm your phone has signal or internet connectivity for push notifications or SMS, and try entering the authenticator app code manually instead of waiting for a push notification.",
+    "category": "IT"
+  },
+  {
+    "question": "No MFA code arrives through any method during VPN login. What should I do?",
+    "ground_truth": "Follow the MFA troubleshooting steps described in Section 4 of the Account Management & Password Reset Guide.",
+    "category": "IT"
+  },
+  {
+    "question": "I'm getting a 'This device is not authorized to connect' error. What does this mean?",
+    "ground_truth": "This indicates your device is not enrolled in company device management (MDM). Personal or unenrolled devices cannot connect to the VPN, and this cannot be self-resolved — you need to contact IT to complete enrollment.",
+    "category": "IT"
+  },
+  {
+    "question": "Should I ever share my MFA code with IT support if they ask for it?",
+    "ground_truth": "No. You should never share your VPN credentials or MFA codes with anyone, including IT staff, since legitimate IT requests will never ask for your MFA code directly.",
+    "category": "IT"
+  },
+  {
+    "question": "Is it okay to stay connected to VPN even when I'm not actively working?",
+    "ground_truth": "No. You should always disconnect from VPN when not actively working, especially on public or shared networks.",
+    "category": "IT"
+  },
+  {
+    "question": "Can I download the GlobalProtect installer from a third-party website if the company portal is slow?",
+    "ground_truth": "No. You should not install VPN client versions from any source other than vpn.siliconvalleytech.co, as third-party download sites may distribute compromised installers.",
+    "category": "IT"
+  },
+  {
+    "question": "I received a VPN login prompt that I did not initiate. What should I do?",
+    "ground_truth": "You should report the unexpected VPN login prompt immediately to the Security Team at security@siliconvalleytech.co rather than waiting for a standard ticket response.",
+    "category": "IT"
+  },
+  {
+    "question": "Who do I contact for a standard VPN installation or connection issue?",
+    "ground_truth": "Submit a request through the IT Service Portal at itsupport.siliconvalleytech.co under the RemoteWork category, which typically has a 1–2 business day response time.",
+    "category": "IT"
+  },
+  {
+    "question": "The VPN is completely blocking my work right now. Who should I contact for urgent help?",
+    "ground_truth": "Call the IT Support Hotline at 1-800-555-0142, which is available 24/7 and should be used for High/Urgent priority issues only.",
+    "category": "IT"
+  },
+  {
+    "question": "Who do I contact if I suspect my VPN credentials have been compromised?",
+    "ground_truth": "Contact the Security Team at security@siliconvalleytech.co immediately to report suspected compromised credentials or an unexpected VPN login.",
+    "category": "IT"
+  },
+  {
+    "question": "What information should I include when submitting a VPN-related ticket?",
+    "ground_truth": "Include your operating system and GlobalProtect version (found under GlobalProtect > About), the exact error message or a screenshot, your general network context (home Wi-Fi, hotel, public network, wired/wireless), and the steps you've already tried, referencing the relevant section of the guide.",
+    "category": "IT"
+  },
+  {
+    "question": "What ticket category should I select for VPN issues, and what priority should I use if it's affecting several remote employees at once?",
+    "ground_truth": "Select 'RemoteWork' as the ticket category, and set the priority to 'Urgent,' since that level covers security concerns or issues blocking multiple people or critical business processes.",
+    "category": "IT"
+  },
+{
+    "question": "What's the difference between the SVT-Corp and SVT-Guest Wi-Fi networks?",
+    "ground_truth": "SVT-Corp is the standard employee network and requires company SSO login, while SVT-Guest is a visitor network only, with no access to internal resources.",
+    "category": "IT"
+  },
+  {
+    "question": "My laptop won't connect to office Wi-Fi. What's the first thing I should try?",
+    "ground_truth": "First confirm Wi-Fi is enabled on your device and airplane mode is off, then forget the network and reconnect by re-entering the password.",
+    "category": "IT"
+  },
+  {
+    "question": "I can see the Wi-Fi network but authentication keeps failing. What could be causing this?",
+    "ground_truth": "This may indicate your account password has expired, so you should check your password status as described in the Account Management & Password Reset Guide.",
+    "category": "IT"
+  },
+  {
+    "question": "Several people on my floor are all having Wi-Fi issues at the same time. What should I do?",
+    "ground_truth": "This may indicate an access point outage. You should submit a ticket labeled 'Wi-Fi Outage – [Floor/Location]' so facilities can be notified, rather than continuing individual troubleshooting.",
+    "category": "IT"
+  },
+  {
+    "question": "How can I check if my internet connection is actually slow?",
+    "ground_truth": "Run a speed test at speedtest.siliconvalleytech.co and note the download/upload results.",
+    "category": "IT"
+  },
+  {
+    "question": "Only some internal tools are slow for me, but regular websites load fine. Is this a general internet problem?",
+    "ground_truth": "No. If only internal tools are slow while the rest of the internet works normally, this may be a VPN or application issue rather than a general internet problem.",
+    "category": "IT"
+  },
+  {
+    "question": "My internet speed is still well below expected after restarting my router and closing background apps. What should I do?",
+    "ground_truth": "If speeds remain consistently below 50% of expected for your connection type after trying the standard steps, submit a ticket labeled 'Slow Internet' including your speed test results, location, and the time of day the issue occurs.",
+    "category": "IT"
+  },
+  {
+    "question": "The office printer keeps disconnecting and I have to manually reset its IP address every time. Is it okay to just keep doing that?",
+    "ground_truth": "No. Repeatedly reconfiguring the IP manually is not a permanent fix — it's a symptom of the printer using a dynamic address instead of a static one. You should submit a ticket labeled 'Printer – Requires Static IP Assignment' so IT can assign a permanent address.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I check if a network printer's IP address matches what my computer expects?",
+    "ground_truth": "Check the printer's current IP under Network Settings > TCP/IP on its control panel, then compare it to the IP configured in your computer's printer settings (Printer Properties > Ports tab on Windows, or Options & Supplies on Mac).",
+    "category": "IT"
+  },
+  {
+    "question": "A printer isn't working for me but also isn't working for several coworkers. Should I keep troubleshooting on my own device?",
+    "ground_truth": "No. If multiple people report the same printer being unreachable, it's a network-side or printer-side issue, and you should submit a ticket rather than continuing individual troubleshooting.",
+    "category": "IT"
+  },
+  {
+    "question": "The office printer keeps jamming multiple times a week. Is this something IT can fix through settings?",
+    "ground_truth": "No. Frequent jams may indicate a hardware fault, and you should submit a ticket labeled 'Printer Hardware – Frequent Jams' for a facilities/vendor service request.",
+    "category": "IT"
+  },
+  {
+    "question": "I'm getting a permission denied error on a shared network drive I used to be able to access. What should I do?",
+    "ground_truth": "This typically indicates a permissions change rather than a connectivity issue. You should not attempt to modify sharing permissions yourself, and instead submit a ticket labeled 'Access Issue – Shared Network Drive' with the exact folder path and a screenshot of the error.",
+    "category": "IT"
+  },
+  {
+    "question": "I need shared drive access for the first time. Should I follow the network troubleshooting steps?",
+    "ground_truth": "No. If this is your first time requesting access to a shared drive, you should follow the access request process in the Account Management & Password Reset Guide rather than troubleshooting connectivity.",
+    "category": "IT"
+  },
+  {
+    "question": "My VPN connects fine, but some internal resources work and others don't. What should I do before contacting IT?",
+    "ground_truth": "First complete the standard VPN troubleshooting steps in the VPN Guide, then document exactly which resources fail and which succeed, and submit a ticket labeled 'VPN Network Analysis Required' with that documentation.",
+    "category": "IT"
+  },
+  {
+    "question": "What information should I gather before contacting IT about a network issue?",
+    "ground_truth": "Gather your device name/asset tag, the network name you're connected to, your location, speed test results if applicable, exact error messages or screenshots, when the issue started and whether it's constant or intermittent, and whether others nearby are experiencing the same issue.",
+    "category": "IT"
+  },
+{
+    "question": "Which MFA method should I use as my primary method, authenticator app or SMS?",
+    "ground_truth": "You should use an authenticator app (Google Authenticator, Microsoft Authenticator, or Duo Mobile) as your primary method, since it is more secure than SMS, which can be intercepted via SIM-swap attacks.",
+    "category": "IT"
+  },
+  {
+    "question": "Where should I store my MFA backup codes?",
+    "ground_truth": "Store backup codes in a password manager or printed in a secure location — not in an unencrypted file on your desktop.",
+    "category": "IT"
+  },
+  {
+    "question": "Do I need to set up MFA separately for VPN access?",
+    "ground_truth": "No. MFA is enforced automatically on every VPN connection attempt, and no separate setup is required beyond the standard MFA enrollment on your account.",
+    "category": "IT"
+  },
+  {
+    "question": "A legacy ERP terminal at my desk doesn't support authenticator apps. How do I get MFA set up for it?",
+    "ground_truth": "Submit a ticket labeled 'Legacy System MFA Token Request' specifying the exact system name. Once approved, IT will issue a physical hardware token (YubiKey) or a time-based token code sheet, depending on the system's requirements.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I collect a hardware MFA token that's been approved for a legacy system?",
+    "ground_truth": "Hardware tokens must be collected in person from the IT desk on Building A, 2nd Floor, with photo ID.",
+    "category": "IT"
+  },
+  {
+    "question": "I lost the hardware MFA token issued to me. Should I submit a routine ticket?",
+    "ground_truth": "No. A lost or stolen hardware token should be reported immediately to security@siliconvalleytech.co rather than through a routine ticket, since it's treated as a potential security exposure.",
+    "category": "IT"
+  },
+  {
+    "question": "What are some common red flags of a phishing email?",
+    "ground_truth": "Common red flags include urgent or threatening language, requests to click a link and verify your password or MFA code, sender addresses that closely mimic a legitimate domain, unexpected attachments like .zip or .exe files, and generic greetings on messages claiming to be from a specific person or team.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I report a suspicious email I haven't interacted with?",
+    "ground_truth": "Without clicking any links or replying, use the Report Phishing button in Outlook or Gmail's toolbar, or if that's unavailable, forward the email as an attachment to phishing@siliconvalleytech.co.",
+    "category": "IT"
+  },
+  {
+    "question": "I clicked a link in a phishing email and entered my password before realizing it was fake. What should I do first?",
+    "ground_truth": "You should change your password immediately at myaccount.siliconvalleytech.co — this should happen first, without waiting for a ticket response — and then report the incident to security@siliconvalleytech.co with the subject line 'CONFIRMED CLICK – Phishing Incident.'",
+    "category": "IT"
+  },
+  {
+    "question": "I think malware may have been downloaded onto my laptop after clicking a suspicious link. Should I keep using it while I wait for IT to respond?",
+    "ground_truth": "No. You should disconnect your device from the network by turning off Wi-Fi or unplugging the ethernet cable, and contact IT Support immediately rather than continuing to use the device.",
+    "category": "IT"
+  },
+  {
+    "question": "I'm not sure if an email is a phishing attempt or legitimate. What should I do?",
+    "ground_truth": "Forward it to phishing@siliconvalleytech.co for review before taking any action. When in doubt, always report — there is no penalty for reporting a legitimate email by mistake.",
+    "category": "IT"
+  },
+  {
+    "question": "My workstation's security settings keep reverting to default after I restart. What should I try before contacting IT?",
+    "ground_truth": "Confirm your device has connected to the company network or VPN recently, then manually trigger a policy refresh — on Windows, run 'gpupdate /force' in an Administrator Command Prompt and restart; on Mac, check that your management profile shows 'Verified' under System Settings > Profiles.",
+    "category": "IT"
+  },
+  {
+    "question": "Can I manually turn off or adjust a security setting like the firewall if it's blocking something I need?",
+    "ground_truth": "No. You should not attempt to manually adjust security settings such as firewall rules, application restrictions, or encryption yourself, even temporarily, as this can trigger compliance alerts and may violate company security policy.",
+    "category": "IT"
+  },
+  {
+    "question": "A security policy is blocking an application I need for my job. Can I request an exception?",
+    "ground_truth": "Yes. Submit a ticket labeled 'Security Policy Exception Request' with a business justification and your manager's email for approval, though exceptions are reviewed by the Security team and are not guaranteed — some restrictions like disk encryption and MFA cannot be exempted under any circumstances.",
+    "category": "IT"
+  },
+  {
+    "question": "I'm getting a digital certificate error when connecting to Wi-Fi or VPN. What should I check first?",
+    "ground_truth": "First confirm your device's date and time are set to automatic/network time, since certificate validation fails if the clock has drifted.",
+    "category": "IT"
+  },
+  {
+    "question": "My device certificate has expired. Can I fix this by re-downloading or reinstalling it myself?",
+    "ground_truth": "No. An expired or invalid certificate typically needs to be reissued centrally and cannot be resolved by re-downloading or manually installing a certificate yourself. Submit a ticket labeled 'Digital Certificate Authentication Issue' instead.",
+    "category": "IT"
+  },
+  {
+    "question": "My fingerprint login stopped working on my laptop. What should I try?",
+    "ground_truth": "Confirm biometric login is enabled in your device settings, then re-enroll your biometric data by removing the existing fingerprint/face profile and adding it again with a clean sensor.",
+    "category": "IT"
+  },
+  {
+    "question": "If my biometric login isn't working, can I just disable my password and MFA and rely on something else?",
+    "ground_truth": "No. Biometric login is a convenience feature only — your password and MFA remain required as fallback authentication and should never be disabled.",
+    "category": "IT"
+  },
+  {
+    "question": "What kinds of security issues should be escalated immediately rather than submitted as a standard ticket?",
+    "ground_truth": "Escalate immediately to security@siliconvalleytech.co for clicking a phishing link or entering credentials on a suspicious site, receiving an MFA prompt you didn't initiate, unrecognized login activity, a lost or stolen company device, suspected malware, or discovering exposed sensitive company data.",
+    "category": "IT"
+  },
+  {
+    "question": "My laptop was stolen over the weekend. Should I wait until Monday to submit a ticket?",
+    "ground_truth": "No. A lost or stolen device should be reported immediately, and you should use the Security Incident Hotline at 1-800-555-0199, which is available 24/7, rather than waiting for the next business day.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I set up dual monitors on my Windows laptop?",
+    "ground_truth": "Connect each monitor with the appropriate cable, right-click the desktop and select Display Settings, confirm both monitors are detected under Multiple Displays, arrange them to match their physical layout, set your main display, and choose Extend or Duplicate these displays.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I set my second monitor as the main display on a Mac?",
+    "ground_truth": "Go to System Settings > Displays, click Arrange, and drag the white menu bar strip to the display you want as your primary screen.",
+    "category": "IT"
+  },
+  {
+    "question": "One of my monitors isn't being detected. What should I try before submitting a ticket?",
+    "ground_truth": "Confirm the cable is fully seated at both ends and try a different cable, disconnect and reconnect the docking station if using one, try a different port, and restart your machine with the monitor connected.",
+    "category": "IT"
+  },
+  {
+    "question": "My monitor still isn't detected after trying the standard troubleshooting steps. What should I include in my ticket?",
+    "ground_truth": "Submit a ticket labeled 'Monitor Not Detected' including the monitor model, cable type, and whether you're using a docking station.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I set the office floor printer as my default printer on Windows?",
+    "ground_truth": "Go to Settings > Bluetooth & Devices > Printers & Scanners, add your floor's printer from the list, then click the printer and select Set as default.",
+    "category": "IT"
+  },
+  {
+    "question": "How can I confirm my printer setup is working correctly after adding it?",
+    "ground_truth": "Print a test page — on Windows via Printer Properties > Print Test Page, or on Mac by selecting the printer in a print dialog and clicking Print.",
+    "category": "IT"
+  },
+  {
+    "question": "My floor's printer doesn't appear when I try to add it. What should I do?",
+    "ground_truth": "First confirm you're on the correct network, then refer to the general connectivity troubleshooting steps, or submit a ticket labeled 'Printer Not Listed' with your floor/location.",
+    "category": "IT"
+  },
+  {
+    "question": "My printouts are coming out streaky and faded. What should I try first?",
+    "ground_truth": "Check the toner/ink levels via the printer's control panel or software, then run the built-in cleaning cycle from the printer's Maintenance or Settings menu.",
+    "category": "IT"
+  },
+  {
+    "question": "I ran the printer cleaning cycle but print quality is still poor. What should I do?",
+    "ground_truth": "The toner/ink cartridge likely needs replacement — submit a ticket labeled 'Printer Supplies – [Location]' for a replacement request.",
+    "category": "IT"
+  },
+  {
+    "question": "The digital signage screen in the lobby isn't updating its content. What's the first thing to check?",
+    "ground_truth": "Confirm the display is powered on with an active picture, then check the network status indicator on the signage player unit, since a red or amber light typically indicates a lost connection.",
+    "category": "IT"
+  },
+  {
+    "question": "I restarted the digital signage player unit but the content still isn't updating. What does this indicate?",
+    "ground_truth": "This typically indicates a content management system (CMS) sync issue rather than a display problem. Submit a ticket labeled 'Digital Signage – Content Not Updating' including the display's location and player unit ID.",
+    "category": "IT"
+  },
+  {
+    "question": "Can I update the content shown on the digital signage screens myself?",
+    "ground_truth": "No. Content updates are managed centrally through the signage CMS by the Facilities/Communications team. You should submit a content request via the IT Service Portal under New Request > Digital Signage Content instead.",
+    "category": "IT"
+  },
+  {
+    "question": "How do I request a second monitor for my desk?",
+    "ground_truth": "Go to the IT Service Portal, select New Request > Hardware Request, choose the equipment from the catalog, provide a business justification, and enter your manager's email for approval. Standard equipment ships or is available within 3–5 business days of approval.",
+    "category": "IT"
+  },
+  {
+    "question": "My laptop keyboard broke after I accidentally spilled coffee on it. Will the replacement be free?",
+    "ground_truth": "Since the damage appears to be physical (a liquid spill), a cost review may apply per company equipment policy, and IT will confirm this during ticket triage, unlike standard warranty faults which are typically replaced at no cost.",
+    "category": "IT"
+  },
+  {
+    "question": "I need a replacement laptop urgently while mine is being repaired. Can I get temporary equipment?",
+    "ground_truth": "Yes. You can request loaner equipment by noting in your ticket that a loaner is needed and specifying the urgency. Loaner equipment is first-come, first-served and must be returned within 10 business days or when your permanent replacement arrives, whichever is sooner.",
+    "category": "IT"
+  },
+  {
+    "question": "What's the minimum internet speed recommended for standard remote work?",
+    "ground_truth": "A minimum of 10 Mbps download / 5 Mbps upload is recommended for standard remote work, or 25 Mbps / 10 Mbps if regularly using Remote Desktop or video calls.",
+    "category": "IT"
+  },
+  {
+    "question": "Do I need to connect to VPN before using Remote Desktop?",
+    "ground_truth": "Yes. You must connect to the company VPN first, as Remote Desktop will not connect without an active VPN session.",
+    "category": "IT"
+  },
+  {
+    "question": "Where do I find my assigned remote desktop address?",
+    "ground_truth": "Your remote desktop address is provided in your onboarding email or available via the IT Service Portal under My Assets.",
+    "category": "IT"
+  },
+  {
+    "question": "I got a certificate warning the first time I connected to Remote Desktop. Should I be concerned?",
+    "ground_truth": "No. A certificate warning on first connection is expected for internal certificates, and you should click Yes to continue.",
+    "category": "IT"
+  },
+  {
+    "question": "Can I access Remote Desktop from my personal laptop?",
+    "ground_truth": "No. Remote Desktop and direct file system access are restricted to company-managed devices only. To work from a personal device, use the web-based Virtual Desktop portal at vdi.siliconvalleytech.co instead, though file downloads are disabled in that mode for data security.",
+    "category": "IT"
+  },
+  {
+    "question": "My Remote Desktop session keeps freezing intermittently. What should I try before submitting a ticket?",
+    "ground_truth": "Check your local internet connection stability with a speed test, close unnecessary applications and browser tabs, and lower the display resolution/quality setting in your Remote Desktop client, since high resolution over a limited connection can cause freezing.",
+    "category": "IT"
+  },
+  {
+    "question": "I keep getting authentication failures when logging into Remote Desktop, even though my password is correct. What could be causing this?",
+    "ground_truth": "This may be caused by your MFA device's clock being out of sync, or a stale VPN session. Confirm your MFA device is set to automatic/network time, and fully disconnect and reconnect your VPN session before retrying.",
+    "category": "IT"
+  },
+  {
+    "question": "My office desktop is completely powered off. Can I still connect to it remotely?",
+    "ground_truth": "No. Remote Desktop cannot wake a fully powered-off machine remotely, so you should confirm your office workstation is powered on before attempting to connect.",
+    "category": "IT"
+  },
+  {
+    "question": "Some of my files aren't syncing through the cloud storage client while others are fine. What could be the issue?",
+    "ground_truth": "If specific files consistently fail to sync while others succeed, check the file name for unsupported characters or excessive length, which can block cloud sync.",
+    "category": "IT"
+  },
+  {
+    "question": "Does IT manage or troubleshoot my personal home router if I have connectivity issues while working remotely?",
+    "ground_truth": "No. Home network setup is the employee's responsibility, and IT does not manage or troubleshoot personal home routers directly, though it can help determine whether an issue is network-side or company-system-side.",
+    "category": "IT"
+  },
+  {
+    "question": "How do new employees get access to the company Slack workspace?",
+    "ground_truth": "New employees receive a Slack invitation email automatically on their first day; they should click Join Now in the email and sign in using their company SSO credentials.",
+    "category": "IT"
+  },
+  {
+    "question": "I didn't receive a Slack invitation on my first day. What should I do?",
+    "ground_truth": "Submit a ticket labeled 'Slack Workspace Access Request' including your start date and manager's name.",
+    "category": "IT"
+  },
+  {
+    "question": "Can I join any Slack channel I want, or do I need approval?",
+    "ground_truth": "Public channels can be joined directly by browsing channels and clicking Join, but private channels require an existing member — such as the channel owner or your manager — to add you.",
+    "category": "IT"
+  },
+  {
+    "question": "Why does my Zoom meeting keep cutting off at 40 minutes?",
+    "ground_truth": "This indicates your account does not have host license access. You need to submit a ticket labeled 'Zoom Host Access Request' with a business justification and manager approval to get an upgrade.",
+    "category": "IT"
+  },
+  {
+    "question": "How long does it typically take to get a Zoom host license upgrade approved and applied?",
+    "ground_truth": "License upgrades are typically applied within 1–2 business days of approval.",
+    "category": "IT"
+  },
+  {
+    "question": "My camera and microphone aren't working during a Zoom call. What should I check?",
+    "ground_truth": "Check that Zoom has camera/microphone permissions enabled in your device's system privacy settings, and confirm the correct device is selected under Zoom's Audio/Video settings.",
+    "category": "IT"
+  },
+  {
+    "question": "Why am I being asked to install an MDM profile when setting up company email on my phone?",
+    "ground_truth": "Company email cannot be configured on mobile without MDM enrollment, which enables remote wipe capability in case the device is lost or stolen, so you must accept this prompt during setup.",
+    "category": "IT"
+  },
+  {
+    "question": "Can I set up company email on any phone regardless of its age?",
+    "ground_truth": "No. The MDM enrollment prompt requires your device to meet minimum OS requirements — iOS 16+ or Android 12+ — and older devices are not supported for company email.",
+    "category": "IT"
+  },
+  {
+    "question": "I don't see a Submit Article option on the intranet. How do I get access to post content?",
+    "ground_truth": "You need contributor access. Submit a ticket labeled 'Intranet Contributor Access Request' including your department and manager's email for approval.",
+    "category": "IT"
+  },
+  {
+    "question": "I lost my phone and it has my company email set up on it. What should I do?",
+    "ground_truth": "Report this immediately as described in the Security & MFA Handbook, Section 8, so the device can be remotely wiped, rather than treating it as a routine ticket.",
+    "category": "IT"
+  }
+]

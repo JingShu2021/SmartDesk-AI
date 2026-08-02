@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Are there pre-approved or recommended vendors/platforms (e.g. specific online course providers) for L&D spending, or can I choose any provider?",
+    "ground_truth": "The Benefits Guide does not list any pre-approved or recommended L&D vendors or platforms. This is not covered — please contact HR or L&D.",
+    "category": "HR"
+  },
+  {
+    "question": "How is network infrastructure (switches, routers, firewalls) maintained, and by which team?",
+    "ground_truth": "The Network Troubleshooting Guide covers employee-facing WiFi/connectivity issues but does not describe how the underlying network infrastructure (switches, routers, firewalls) is maintained or by whom. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Who is responsible for patching and maintaining the operating systems on company servers?",
+    "ground_truth": "The Security & MFA Handbook describes group policy enforcement on employee workstations but does not address server OS patching responsibility. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Does the company issue corporate credit cards, or is expense reimbursement always paid out-of-pocket first?",
+    "ground_truth": "The Payroll Guide describes reimbursement of 'approved business expenses' but does not mention whether a corporate card program exists as an alternative to out-of-pocket payment. This is not covered — please contact Payroll.",
+    "category": "HR"
+  },
+  {
+    "question": "How often does the company conduct software license compliance audits?",
+    "ground_truth": "The knowledge base does not mention license compliance audits or their frequency. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Does the company use on-premise servers, cloud infrastructure, or a hybrid model for internal systems?",
+    "ground_truth": "The knowledge base references specific cloud tools (e.g. Box, Google Drive, Zoom) but does not describe the underlying hosting model for the company's own internal systems. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "How is 'job-related' defined for L&D budget eligibility — is manager sign-off sufficient, or is there a formal review committee?",
+    "ground_truth": "The Benefits Guide requires L&D spending to be for 'job-related' courses, certifications, conferences, or books and requires manager approval, but it does not define how relevance is formally assessed or whether a review committee is involved. This is not covered — please contact HR.",
+    "category": "HR"
+  },
+  {
+    "question": "How do I navigate to my digital pay stubs within the employee self-service portal?",
+    "ground_truth": "The Payroll Guide confirms digital pay stubs are available through the employee self-service payroll portal but does not walk through the navigation steps to find them. This is not covered — please contact Payroll.",
+    "category": "HR"
+  },
+  {
+    "question": "Is the intranet accessible on mobile devices, or only via desktop browser?",
+    "ground_truth": "The knowledge base does not state whether the intranet supports mobile access or is desktop-browser only. This is not covered — please contact IT Support.",
+    "category": "IT"
+  },
+  {
+    "question": "Does the $2,000 L&D budget cover travel and accommodation costs for an out-of-town conference, or only the registration fee?",
+    "ground_truth": "The Benefits Guide confirms a $2,000 annual L&D budget for courses, certifications, conferences, or books, but does not specify whether travel/accommodation costs are included or only registration-type fees. This is not covered — please contact HR or your manager.",
+    "category": "HR"
+  }
+]
